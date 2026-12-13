@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "label-noise-lr-nb-grid"
+version = "0.1.0"
+description = "LR vs multinomial NB under asymmetric label noise: does a wider C grid move the crossover?"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.2.6",
+    "scikit-learn==1.7.2",
+    "datasets==5.0.1",
+    "joblib==1.5.2",
+    "matplotlib==3.10.7",
+    "pandas==2.3.3",
+]
+
+[tool.setuptools]
+py-modules = ["method", "analyze", "audit_rederive"]

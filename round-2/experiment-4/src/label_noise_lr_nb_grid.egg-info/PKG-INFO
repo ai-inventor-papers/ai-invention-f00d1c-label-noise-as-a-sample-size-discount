@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: label-noise-lr-nb-grid
+Version: 0.1.0
+Summary: LR vs multinomial NB under asymmetric label noise: does a wider C grid move the crossover?
+Requires-Python: ==3.12.*
+Requires-Dist: numpy==2.2.6
+Requires-Dist: scikit-learn==1.7.2
+Requires-Dist: datasets==5.0.1
+Requires-Dist: joblib==1.5.2
+Requires-Dist: matplotlib==3.10.7
+Requires-Dist: pandas==2.3.3

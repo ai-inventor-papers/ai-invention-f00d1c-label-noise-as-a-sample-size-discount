@@ -1,0 +1,459 @@
+{
+ "search_points_note": "first sign change of mean d along e points; valid in [0.05,0.30]",
+ "crossovers": [
+  {
+   "arm": "asym",
+   "n": "250",
+   "grid": "old",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": null,
+   "located_raw": null,
+   "censored": true,
+   "censored_fraction_bootstrap": 0.7856,
+   "ci95": [
+    0.05025436948428017,
+    0.29800540842615736
+   ],
+   "local_grid_gap": null,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "250",
+   "grid": "new",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": null,
+   "located_raw": null,
+   "censored": true,
+   "censored_fraction_bootstrap": 0.8347,
+   "ci95": [
+    0.0501849891346743,
+    0.09033162973416217
+   ],
+   "local_grid_gap": null,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "1000",
+   "grid": "old",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.06434659090909084,
+   "located_raw": 0.06434659090909084,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.07669999999999999,
+   "ci95": [
+    0.05220056672886854,
+    0.0784458915145005
+   ],
+   "local_grid_gap": 0.05,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "1000",
+   "grid": "new",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.0603133159268929,
+   "located_raw": 0.0603133159268929,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.14100000000000001,
+   "ci95": [
+    0.05125096894339475,
+    0.07230270555409027
+   ],
+   "local_grid_gap": 0.05,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "4000",
+   "grid": "old",
+   "points": [
+    0.02,
+    0.04,
+    0.05,
+    0.06,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.07114583333333334,
+   "located_raw": 0.07114583333333334,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.0,
+   "ci95": [
+    0.06323654626431088,
+    0.07867244983929852
+   ],
+   "local_grid_gap": 0.04000000000000001,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "4000",
+   "grid": "new",
+   "points": [
+    0.02,
+    0.04,
+    0.05,
+    0.06,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.07160342717258264,
+   "located_raw": 0.07160342717258264,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.00019999999999997797,
+   "ci95": [
+    0.06372458941257354,
+    0.07861715095778825
+   ],
+   "local_grid_gap": 0.04000000000000001,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "all",
+   "grid": "old",
+   "points": [
+    0.02,
+    0.04,
+    0.05,
+    0.06,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.06797047970479703,
+   "located_raw": 0.06797047970479703,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.0019000000000000128,
+   "ci95": [
+    0.06070407807598464,
+    0.07424036366841699
+   ],
+   "local_grid_gap": 0.04000000000000001,
+   "unresolved": false
+  },
+  {
+   "arm": "asym",
+   "n": "all",
+   "grid": "new",
+   "points": [
+    0.02,
+    0.04,
+    0.05,
+    0.06,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.0659724950884086,
+   "located_raw": 0.0659724950884086,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.0009000000000000119,
+   "ci95": [
+    0.058321049990591414,
+    0.07225689353534062
+   ],
+   "local_grid_gap": 0.04000000000000001,
+   "unresolved": false
+  },
+  {
+   "arm": "mirror",
+   "n": "250",
+   "grid": "old",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.0941690962099126,
+   "located_raw": 0.0941690962099126,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.0040000000000000036,
+   "ci95": [
+    0.06443957451785068,
+    0.13699499991030756
+   ],
+   "local_grid_gap": 0.05,
+   "unresolved": true
+  },
+  {
+   "arm": "mirror",
+   "n": "250",
+   "grid": "new",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.08292682926829273,
+   "located_raw": 0.08292682926829273,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.059699999999999975,
+   "ci95": [
+    0.05461556226683245,
+    0.12507980740456207
+   ],
+   "local_grid_gap": 0.05,
+   "unresolved": true
+  },
+  {
+   "arm": "mirror",
+   "n": "1000",
+   "grid": "old",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.11395939086294418,
+   "located_raw": 0.11395939086294418,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.00019999999999997797,
+   "ci95": [
+    0.09658217946190982,
+    0.13443756376532973
+   ],
+   "local_grid_gap": 0.1,
+   "unresolved": false
+  },
+  {
+   "arm": "mirror",
+   "n": "1000",
+   "grid": "new",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.11200331125827817,
+   "located_raw": 0.11200331125827817,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.0,
+   "ci95": [
+    0.09176464953797603,
+    0.13179422502335503
+   ],
+   "local_grid_gap": 0.1,
+   "unresolved": false
+  },
+  {
+   "arm": "mirror",
+   "n": "4000",
+   "grid": "old",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.098394495412844,
+   "located_raw": 0.098394495412844,
+   "censored": false,
+   "censored_fraction_bootstrap": 9.999999999998899e-05,
+   "ci95": [
+    0.08411926644399711,
+    0.10821047840254555
+   ],
+   "local_grid_gap": 0.05,
+   "unresolved": false
+  },
+  {
+   "arm": "mirror",
+   "n": "4000",
+   "grid": "new",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.09654654654654651,
+   "located_raw": 0.09654654654654651,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.00029999999999996696,
+   "ci95": [
+    0.08277462995922226,
+    0.1069481264789466
+   ],
+   "local_grid_gap": 0.05,
+   "unresolved": false
+  },
+  {
+   "arm": "mirror",
+   "n": "all",
+   "grid": "old",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.10127253446447507,
+   "located_raw": 0.10127253446447507,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.0004999999999999449,
+   "ci95": [
+    0.0932527534823453,
+    0.10938164672132968
+   ],
+   "local_grid_gap": 0.1,
+   "unresolved": false
+  },
+  {
+   "arm": "mirror",
+   "n": "all",
+   "grid": "new",
+   "points": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "n_seeds": 20,
+   "crossover_e": 0.10106439595529534,
+   "located_raw": 0.10106439595529534,
+   "censored": false,
+   "censored_fraction_bootstrap": 0.00029999999999996696,
+   "ci95": [
+    0.0928422911560392,
+    0.10938297442808281
+   ],
+   "local_grid_gap": 0.1,
+   "unresolved": false
+  }
+ ],
+ "move_test_paired": {
+  "asym|250": {
+   "crossover_old": null,
+   "crossover_new": null,
+   "point_diff_new_minus_old": null,
+   "diff_ci95": [
+    -0.00634945908127401,
+    0.0007089281461730174
+   ],
+   "fraction_both_valid": 0.1691,
+   "n_seeds": 20
+  },
+  "asym|1000": {
+   "crossover_old": 0.06434659090909084,
+   "crossover_new": 0.0603133159268929,
+   "point_diff_new_minus_old": -0.0040332749821979375,
+   "diff_ci95": [
+    -0.01107988284457096,
+    -0.0007060666446541659
+   ],
+   "fraction_both_valid": 0.8705,
+   "n_seeds": 20
+  },
+  "asym|4000": {
+   "crossover_old": 0.07114583333333334,
+   "crossover_new": 0.07160342717258264,
+   "point_diff_new_minus_old": 0.0004575938392493012,
+   "diff_ci95": [
+    -0.001384462395736376,
+    0.0025516289955274927
+   ],
+   "fraction_both_valid": 0.9999,
+   "n_seeds": 20
+  },
+  "asym|all": {
+   "crossover_old": 0.06797047970479703,
+   "crossover_new": 0.0659724950884086,
+   "point_diff_new_minus_old": -0.0019979846163884207,
+   "diff_ci95": [
+    -0.006722766229575545,
+    0.00048135891980443014
+   ],
+   "fraction_both_valid": 0.9982,
+   "n_seeds": 20
+  },
+  "mirror|250": {
+   "crossover_old": 0.0941690962099126,
+   "crossover_new": 0.08292682926829273,
+   "point_diff_new_minus_old": -0.011242266941619866,
+   "diff_ci95": [
+    -0.03373124271561813,
+    -0.0013392369470632322
+   ],
+   "fraction_both_valid": 0.9411,
+   "n_seeds": 20
+  },
+  "mirror|1000": {
+   "crossover_old": 0.11395939086294418,
+   "crossover_new": 0.11200331125827817,
+   "point_diff_new_minus_old": -0.001956079604666011,
+   "diff_ci95": [
+    -0.005196376338731186,
+    -0.00046143356525642156
+   ],
+   "fraction_both_valid": 0.9999,
+   "n_seeds": 20
+  },
+  "mirror|4000": {
+   "crossover_old": 0.098394495412844,
+   "crossover_new": 0.09654654654654651,
+   "point_diff_new_minus_old": -0.0018479488662974802,
+   "diff_ci95": [
+    -0.003854940470166973,
+    0.00042300546225860553
+   ],
+   "fraction_both_valid": 0.9995,
+   "n_seeds": 20
+  },
+  "mirror|all": {
+   "crossover_old": 0.10127253446447507,
+   "crossover_new": 0.10106439595529534,
+   "point_diff_new_minus_old": -0.00020813850917972276,
+   "diff_ci95": [
+    -0.0011781372971473524,
+    0.0006445376357105963
+   ],
+   "fraction_both_valid": 0.9988,
+   "n_seeds": 20
+  }
+ }
+}
