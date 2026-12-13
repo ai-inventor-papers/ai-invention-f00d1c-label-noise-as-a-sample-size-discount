@@ -1,0 +1,113 @@
+{
+ "metadata": {
+  "evaluation_name": "x = n(1-2e)^2 collapse test (retrain-free)",
+  "config": {
+   "B": 2000,
+   "rng_seed": 20261213,
+   "knots_raw": [
+    5.521460917862246,
+    6.907755278982137,
+    8.294049640102028,
+    9.05122740031911
+   ],
+   "knot_frac": [
+    0.0,
+    0.3333333333333333,
+    0.6666666666666666,
+    1.0
+   ],
+   "threshold": 0.75,
+   "n_values": [
+    250,
+    1000,
+    4000,
+    8529
+   ],
+   "e_values": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "p_comparators": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "lr_c_top": 30.0,
+   "note_x": "x = n(1-2e)^2 with e the mean realised flip rate over the seeds in each resample (sensitivity: nominal e)"
+  },
+  "inputs": {
+   "dep2_3tIi": "inputs/dep2_3tIiv1G6smzB_full_method_out.json",
+   "dep3_aZ8": "inputs/dep3_aZ8if5rt4e7i_full_method_out.json"
+  }
+ },
+ "metrics_agg": {
+  "R_dep2_3tIi_LR": 0.10671722723399654,
+  "Rlo_dep2_3tIi_LR": 0.08609554890594603,
+  "Rhi_dep2_3tIi_LR": 0.17254445816656566,
+  "R_dep2_3tIi_NB": 0.11767565741492114,
+  "Rlo_dep2_3tIi_NB": 0.09814548110994772,
+  "Rhi_dep2_3tIi_NB": 0.16127591664516366,
+  "R_dep3_aZ8_LR": 0.13592581453033123,
+  "Rlo_dep3_aZ8_LR": 0.10335320794293246,
+  "Rhi_dep3_aZ8_LR": 0.204378880422492,
+  "R_dep3_aZ8_NB": 0.13049808097909238,
+  "Rlo_dep3_aZ8_NB": 0.10751996227583976,
+  "Rhi_dep3_aZ8_NB": 0.18644124122272954,
+  "R_pooled_LR": 0.09839039349748044,
+  "Rlo_pooled_LR": 0.08159996851085373,
+  "Rhi_pooled_LR": 0.14055389790814615,
+  "R_pooled_NB": 0.10097406709440204,
+  "Rlo_pooled_NB": 0.0878487188393914,
+  "Rhi_pooled_NB": 0.13266799426107986
+ },
+ "datasets": [
+  {
+   "dataset": "collapse_and_cell_summary",
+   "examples": [
+    {
+     "input": "artifact=dep2_3tIi, model=LR: spread ratio R = RMS(x)/RMS(raw n), x = n(1-2e)^2, seed-level bootstrap 2000 resamples, pre-set rule upper bound < 0.75",
+     "output": "R=0.1067 [0.0861, 0.1725]; collapse_supported=yes; RMS_n=0.03295; RMS_x=0.00352",
+     "metadata_artifact": "dep2_3tIi",
+     "metadata_model": "LR",
+     "metadata_quantity": "spread_ratio_R_p2",
+     "eval_R": 0.10671722723399654,
+     "eval_R_ci_lo": 0.08609554890594603,
+     "eval_R_ci_hi": 0.17254445816656566,
+     "eval_rms_n": 0.03294661270904796,
+     "eval_rms_x": 0.0035159711550619495,
+     "eval_R_nominal_e": 0.11096274517999206
+    },
+    {
+     "input": "artifact=dep2_3tIi, model=NB: spread ratio R = RMS(x)/RMS(raw n), x = n(1-2e)^2, seed-level bootstrap 2000 resamples, pre-set rule upper bound < 0.75",
+     "output": "R=0.1177 [0.0981, 0.1613]; collapse_supported=yes; RMS_n=0.03448; RMS_x=0.00406",
+     "metadata_artifact": "dep2_3tIi",
+     "metadata_model": "NB",
+     "metadata_quantity": "spread_ratio_R_p2",
+     "eval_R": 0.11767565741492114,
+     "eval_R_ci_lo": 0.09814548110994772,
+     "eval_R_ci_hi": 0.16127591664516366,
+     "eval_rms_n": 0.03448195862331489,
+     "eval_rms_x": 0.004057687149952689,
+     "eval_R_nominal_e": 0.12213798311757747
+    },
+    {
+     "input": "artifact=dep3_aZ8, model=LR: spread ratio R = RMS(x)/RMS(raw n), x = n(1-2e)^2, seed-level bootstrap 2000 resamples, pre-set rule upper bound < 0.75",
+     "output": "R=0.1359 [0.1034, 0.2044]; collapse_supported=yes; RMS_n=0.03057; RMS_x=0.00415",
+     "metadata_artifact": "dep3_aZ8",
+     "metadata_model": "LR",
+     "metadata_quantity": "spread_ratio_R_p2",
+     "eval_R": 0.13592581453033123,
+     "eval_R_ci_lo": 0.10335320794293246,
+     "eval_R_ci_hi": 0.204378880422492,
+     "eval_rms_n": 0.03056540771501668,
+     "eval_rms_x": 0.004154627940115313,
+     "eval_R_nominal_e": 0.1245979193466949
+    }
+   ]
+  }
+ ]
+}
