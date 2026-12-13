@@ -1,0 +1,17 @@
+[project]
+name = "label-noise-lr-vs-nb"
+version = "1.0.0"
+description = "Where small label noise flips the winner: LR (TF-IDF) vs multinomial NB under asymmetric label noise (Rotten Tomatoes)."
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.2.6",
+    "scikit-learn==1.7.2",
+    "scipy==1.16.3",
+    "pandas==2.3.3",
+    "matplotlib==3.10.7",
+    "datasets==5.0.1",
+]
+
+# Versions are the ones the full run used (system interpreter, Python 3.12.14).
+# The run did not create a .venv; `uv run --no-project` used the system interpreter.
+# Reproduce with: uv run --no-project python method.py --mode full --workers 2

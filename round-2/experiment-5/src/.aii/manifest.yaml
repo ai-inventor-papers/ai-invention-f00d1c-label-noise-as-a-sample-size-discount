@@ -1,0 +1,4 @@
+# Heavy-path decisions for this round.
+# Every file in this workspace is small: the largest is full_method_out.json (about 0.7 MB).
+# No cache, venv, checkpoint or large binary was created, so there are no entries.
+entries: []

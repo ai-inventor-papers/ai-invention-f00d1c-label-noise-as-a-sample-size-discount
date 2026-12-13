@@ -1,0 +1,350 @@
+{
+ "metadata": {
+  "artifact": "Where small label noise flips the winner",
+  "mode": "preview",
+  "question": "Does small asymmetric label noise change which of logistic regression (TF-IDF) or multinomial naive Bayes generalises better on Rotten Tomatoes sentence polarity?",
+  "method_script": "method.py",
+  "dataset": "cornell-movie-review-data/rotten_tomatoes"
+ },
+ "datasets": [
+  {
+   "dataset": "rotten_tomatoes_draws",
+   "examples": [
+    {
+     "input": "{\"arm\": \"A\", \"n\": 250, \"e\": 0.0, \"seed\": 0, \"n_train\": 250}",
+     "output": "{\"lr_test_acc\": 0.6099390529770277, \"lr_chosen_C\": 2.154434690031882, \"lr_edge\": null, \"nb_test_acc\": 0.6080637599624942, \"nb_chosen_alpha\": 0.01, \"nb_edge\": \"lower\", \"realised_flip\": {\"overall\": 0.0, \"pos\": 0.0, \"neg\": 0.0, \"n_flipped\": 0}, \"noisy_pos_share\": 0.5, \"vocab_size\": 5923}",
+     "predict_logreg_tfidf": "0.6099",
+     "predict_multinomial_nb": "0.6081"
+    },
+    {
+     "input": "{\"arm\": \"A\", \"n\": 250, \"e\": 0.1, \"seed\": 0, \"n_train\": 250}",
+     "output": "{\"lr_test_acc\": 0.5864978902953587, \"lr_chosen_C\": 21.54434690031882, \"lr_edge\": null, \"nb_test_acc\": 0.5954055321143928, \"nb_chosen_alpha\": 0.3, \"nb_edge\": null, \"realised_flip\": {\"overall\": 0.096, \"pos\": 0.144, \"neg\": 0.048, \"n_flipped\": 24}, \"noisy_pos_share\": 0.452, \"vocab_size\": 5923}",
+     "predict_logreg_tfidf": "0.5865",
+     "predict_multinomial_nb": "0.5954"
+    }
+   ]
+  }
+ ],
+ "analysis": {
+  "config": {
+   "mode": "preview",
+   "dataset": "cornell-movie-review-data/rotten_tomatoes",
+   "n_list": [
+    250
+   ],
+   "e_list": [
+    0.0,
+    0.1
+   ],
+   "seeds": [
+    0
+   ],
+   "n_seeds": 1,
+   "sign_grid": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.08,
+    0.1
+   ],
+   "C_grid": [
+    0.01,
+    0.021544346900318832,
+    0.046415888336127774,
+    0.1,
+    0.21544346900318834,
+    0.46415888336127775,
+    1.0,
+    2.154434690031882,
+    4.6415888336127775,
+    10.0,
+    21.54434690031882,
+    46.41588833612777,
+    100.0
+   ],
+   "alpha_grid": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ],
+   "C_cap_sensitivity": 30.0,
+   "bootstrap_resamples": 10000,
+   "deviations_and_choices": [
+    "Test accuracy is stored for every LR C and NB alpha grid point (diagnostic only). The capped-at-30 sensitivity needs test accuracy at C<=30 under the inner-CV choice, which the plan's 'no refitting' wording cannot supply; selection never uses the test set.",
+    "Training subsets are per-seed permutation prefixes: a balanced n draw is the first n/2 positives and first n/2 negatives of the seed's permutation, so draws are nested within a seed across n.",
+    "Label-flip uniforms are one array per seed; flip sets are nested across e (threshold rule).",
+    "The TF-IDF vocabulary and IDF are fit on the training texts of each draw (no labels), once per (n, seed) and reused across e; the test texts are transformed with that vectorizer.",
+    "Bootstrap resample indices are drawn once per run and shared across all cells, so paired differences and excesses are resampled on the same seeds.",
+    "Arm B clean subsample uses the same per-seed permutations, so the Arm B and clean balanced draws share items.",
+    "Arm B at n=all is infeasible (negatives needed 5544 > 4264) and is logged, not run.",
+    "Sign-change location is linear interpolation on the 9-point e grid; the crossover can be censored.",
+    "Figures are plain matplotlib in one fixed house style; the aii-data-fig-gen skill was not available in this session."
+   ]
+  },
+  "checks": {
+   "dataset_counts": {
+    "rows": 10662,
+    "pos": 5331,
+    "neg": 5331,
+    "pool": 8529,
+    "test": 2133,
+    "rows_ok": true,
+    "split_ok": true
+   },
+   "flip_rate_e0.10": {
+    "n": 250,
+    "n_draws": 1,
+    "overall_within_0.01_frac": 1.0,
+    "overall_sd_observed": null,
+    "overall_sd_binomial_expected": 0.01870828693386971,
+    "pos_within_0.02_frac": 1.0,
+    "neg_within_0.02_frac": 1.0,
+    "note": "the plan's 0.01 overall tolerance is about 2 binomial SDs at this n; the observed SD is reported next to it"
+   },
+   "arm_B_share": {
+    "draws": 0,
+    "feasible_draws": 0,
+    "all_share_exact": true,
+    "infeasible_draws": 0,
+    "n_all_infeasible": "Arm B at n=all needs 0.65*8529=5544 negatives; pool has 4264 (not run)"
+   },
+   "nan_free": true,
+   "unit_errors": 0,
+   "clean_baseline_sign": {
+    "250": {
+     "mean_LR_minus_NB": 0.0018752930145334856,
+     "NB_ahead_on_clean_labels": false,
+     "mean_acc_LR": 0.6099390529770277,
+     "mean_acc_NB": 0.6080637599624942
+    }
+   },
+   "clean_n250_plausible_0.55_0.70": true,
+   "bootstrap_contains_point_at_e0": {
+    "250": true
+   },
+   "sign_change_brackets_ok": {
+    "250": true
+   },
+   "paired_inputs": "both models are fitted inside one call on the same noisy label array (noisy_label_sha1 stored once per draw) and the same train/test matrices"
+  },
+  "timing": {
+   "sum_unit_seconds": 0.51,
+   "n_units_ok": 1,
+   "n_units_error": 0,
+   "mean_fit_seconds_per_draw_by_n": {
+    "250": 0.20700000000000002
+   }
+  },
+  "accuracy_table": [
+   {
+    "arm": "A",
+    "n": 250,
+    "e": 0.0,
+    "LR": {
+     "mean": 0.6099390529770277,
+     "lo": null,
+     "hi": null
+    },
+    "NB": {
+     "mean": 0.6080637599624942,
+     "lo": null,
+     "hi": null
+    },
+    "paired_diff_LR_minus_NB": {
+     "mean": 0.0018752930145334856,
+     "lo": null,
+     "hi": null
+    },
+    "paired_diff_LRcap30_minus_NB": {
+     "mean": 0.0018752930145334856,
+     "lo": null,
+     "hi": null
+    }
+   },
+   {
+    "arm": "A",
+    "n": 250,
+    "e": 0.1,
+    "LR": {
+     "mean": 0.5864978902953587,
+     "lo": null,
+     "hi": null
+    },
+    "NB": {
+     "mean": 0.5954055321143928,
+     "lo": null,
+     "hi": null
+    },
+    "paired_diff_LR_minus_NB": {
+     "mean": -0.00890764181903414,
+     "lo": null,
+     "hi": null
+    },
+    "paired_diff_LRcap30_minus_NB": {
+     "mean": -0.00890764181903414,
+     "lo": null,
+     "hi": null
+    }
+   }
+  ],
+  "sign_change": {
+   "250": {
+    "grid": [
+     0.0,
+     0.1
+    ],
+    "mean_d_by_e": [
+     0.0018752930145334856,
+     -0.00890764181903414
+    ],
+    "ci95_d_by_e": [
+     [
+      0.0018752930145334856,
+      0.0018752930145334856
+     ],
+     [
+      -0.00890764181903414,
+      -0.00890764181903414
+     ]
+    ],
+    "crossover": 0.017391304347825955,
+    "flag": "interior",
+    "direction": "NB_overtakes_LR",
+    "bracket": [
+     0.0,
+     0.1
+    ],
+    "bracket_sign_check": true,
+    "crossover_ci95": [
+     0.017391304347825955,
+     0.017391304347825955
+    ],
+    "n_resamples_with_crossover": 10000,
+    "frac_resamples_without_crossover": 0.0,
+    "resample_flags": {
+     "interior": 10000
+    }
+   }
+  },
+  "sign_change_capped_C30": {
+   "250": {
+    "grid": [
+     0.0,
+     0.1
+    ],
+    "mean_d_by_e": [
+     0.0018752930145334856,
+     -0.00890764181903414
+    ],
+    "ci95_d_by_e": [
+     [
+      0.0018752930145334856,
+      0.0018752930145334856
+     ],
+     [
+      -0.00890764181903414,
+      -0.00890764181903414
+     ]
+    ],
+    "crossover": 0.017391304347825955,
+    "flag": "interior",
+    "direction": "NB_overtakes_LR",
+    "bracket": [
+     0.0,
+     0.1
+    ],
+    "bracket_sign_check": true,
+    "crossover_ci95": [
+     0.017391304347825955,
+     0.017391304347825955
+    ],
+    "n_resamples_with_crossover": 10000,
+    "frac_resamples_without_crossover": 0.0,
+    "resample_flags": {
+     "interior": 10000
+    }
+   }
+  },
+  "NB_specific_excess": [
+   {
+    "arm": "A",
+    "n": 250,
+    "e": 0.1,
+    "excess": {
+     "mean": -0.010782934833567626,
+     "lo": null,
+     "hi": null
+    }
+   }
+  ],
+  "arm_B_mechanism_rule": {},
+  "realised_flip_rates": [
+   {
+    "n": 250,
+    "e": 0.0,
+    "n_draws": 1,
+    "overall_mean": 0.0,
+    "overall_min": 0.0,
+    "overall_max": 0.0,
+    "pos_mean": 0.0,
+    "pos_min": 0.0,
+    "pos_max": 0.0,
+    "neg_mean": 0.0,
+    "neg_min": 0.0,
+    "neg_max": 0.0,
+    "target_pos": 0.0,
+    "target_neg": 0.0
+   },
+   {
+    "n": 250,
+    "e": 0.1,
+    "n_draws": 1,
+    "overall_mean": 0.096,
+    "overall_min": 0.096,
+    "overall_max": 0.096,
+    "pos_mean": 0.144,
+    "pos_min": 0.144,
+    "pos_max": 0.144,
+    "neg_mean": 0.048,
+    "neg_min": 0.048,
+    "neg_max": 0.048,
+    "target_pos": 0.15000000000000002,
+    "target_neg": 0.05
+   }
+  ],
+  "edge_hits": [
+   {
+    "arm": "A",
+    "n": 250,
+    "e": 0.0,
+    "n_draws": 1,
+    "LR_C_at_1e-2": 0,
+    "LR_C_at_1e2": 0,
+    "LR_C_at_capped_30_edge": 0,
+    "NB_alpha_at_0.01": 1,
+    "NB_alpha_at_3.0": 0,
+    "LR_convergence_warnings": 0
+   },
+   {
+    "arm": "A",
+    "n": 250,
+    "e": 0.1,
+    "n_draws": 1,
+    "LR_C_at_1e-2": 0,
+    "LR_C_at_1e2": 0,
+    "LR_C_at_capped_30_edge": 1,
+    "NB_alpha_at_0.01": 0,
+    "NB_alpha_at_3.0": 0,
+    "LR_convergence_warnings": 0
+   }
+  ],
+  "errors": []
+ }
+}
