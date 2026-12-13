@@ -1,0 +1,509 @@
+{
+ "datasets": [
+  {
+   "dataset": "rotten_tomatoes",
+   "examples": [
+    {
+     "input": "what sets ms . birot's film apart from others in the genre is a greater attention to the parents -- and particularly the fateful fathers -- in the emotional evolution of the two bewitched adolescents .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "while super troopers is above academy standards , its quintet of writers could still use some more schooling .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "i hated every minute of it .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a plodding teen remake that's so mechanical you can smell the grease on the plot twists .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "this is a good movie in spurts , but when it doesn't work , it's at important times .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "anchored by a terrific performance by abbass , satin rouge shows that the idea of women's self-actualization knows few continental divides .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "some motion pictures portray ultimate passion ; others create ultimate thrills . men in black ii achieves ultimate insignificance -- it's the sci-fi comedy spectacle as whiffle-ball epic .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "twohy knows how to inflate the mundane into the scarifying , and gets full mileage out of the rolling of a stray barrel or the unexpected blast of a phonograph record .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "despite the authenticity of the trappings , the film is overblown in its plotting , hackneyed in its dialogue and anachronistic in its style .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "this is a film living far too much in its own head .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "once the 50 year old benigni appears as the title character , we find ourselves longing for the block of wood to come back .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "stitch is a bad mannered , ugly and destructive little * * * * . no cute factor here . not that i mind ugly ; the problem is he has no character , loveable or otherwise .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "to me , it sounds like a cruel deception carried out by men of marginal intelligence , with reactionary ideas about women and a total lack of empathy .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "'the war of the roses , ' trailer-trash style . entertaining but like shooting fish in a barrel .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "for each chuckle there are at least 10 complete misses , many coming from the amazingly lifelike tara reid , whose acting skills are comparable to a cardboard cutout .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "large budget notwithstanding , the movie is such a blip on the year's radar screen that it's tempting just to go with it for the ride . but this time , the old mib label stands for milder isn't better .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "hardly a nuanced portrait of a young woman's breakdown , the film nevertheless works up a few scares .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "[sen's] soap opera-ish approach undermines his good intentions .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "if you're in the mood for a bollywood film , here's one for you .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "why come up with something even quasi-original , when you can pillage from shirley jackson , richard matheson . . . and puke up something like rose red ?",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it showcases carvey's talent for voices , but not nearly enough and not without taxing every drop of one's patience to get to the good stuff .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's not exactly a gourmet meal but the fare is fair , even coming from the drive-thru .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a pointed , often tender , examination of the pros and cons of unconditional love and familial duties .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a knowing look at female friendship , spiked with raw urban humor .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "i don't think i've been as entranced and appalled by an asian film since shinya tsukamoto's iron man .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's another stale , kill-by-numbers flick , complete with blade-thin characters and terrible , pun-laden dialogue .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "will undoubtedly play well in european markets , where mr . besson is a brand name , and in asia , where ms . shu is an institution , but american audiences will probably find it familiar and insufficiently cathartic .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "director roger michell does so many of the little things right that it's difficult not to cuss him out severely for bungling the big stuff .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "steers turns in a snappy screenplay that curls at the edges ; it's so clever you want to hate it . but he somehow pulls it off .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "ultimately engages less for its story of actorly existential despair than for its boundary-hopping formal innovations and glimpse into another kind of chinese 'cultural revolution . '",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "by turns numbingly dull-witted and disquietingly creepy .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "cuts right through the b . s . giving a big middle-fingered \" shut up \" to those who talk up what is nothing more than two guys beating the hell outta one another .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "succeeds where its recent predecessor miserably fails because it demands that you suffer the dreadfulness of war from both sides .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "meanders between its powerful moments .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "trite , banal , cliched , mostly inoffensive .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "trying to make head or tail of the story in the hip-hop indie snipes is enough to give you brain strain -- and the pay-off is negligible .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the kind of trifle that date nights were invented for .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "directed without the expected flair or imagination by hong kong master john woo , windtalkers airs just about every cliche in the war movie compendium across its indulgent two-hour-and-fifteen-minute length .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "boasts enough funny dialogue and sharp characterizations to be mildly amusing .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "what a great way to spend 4 units of your day .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's crap on a leash--far too polite to scale the lunatic heights of joe dante's similarly styled gremlins .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "when it's not wallowing in hormonal melodrama , \" real women have curves \" is a sweet , honest , and enjoyable comedy-drama about a young woman who wants many things in life , but fears she'll become her mother before she gets to fulfill her dreams .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "brings to a spectacular completion one of the most complex , generous and subversive artworks of the last decade .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "craig bartlett and director tuck tucker should be commended for illustrating the merits of fighting hard for something that really matters .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's one of the most honest films ever made about hollywood .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "earns its laughs from stock redneck 'types' and from the many , many moments when we recognize even without the elizabethan prose , the play behind the thing .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the pairing does sound promising in theory . . . but their lack of chemistry makes eddie murphy and robert deniro in showtime look like old , familiar vaudeville partners .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "what a bewilderingly brilliant and entertaining movie this is .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a fairly by-the-books blend of action and romance with sprinklings of intentional and unintentional comedy .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "in death to smoochy , we don't get williams' usual tear and a smile , just sneers and bile , and the spectacle is nothing short of refreshing .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's sweet , funny , charming , and completely delightful .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "we admire this film for its harsh objectivity and refusal to seek our tears , our sympathies .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a fascinating , unnerving examination of the delusions of one unstable man .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "for all its shoot-outs , fistfights , and car chases , this movie is a phlegmatic bore , so tedious it makes the silly spy vs . spy film the sum of all fears , starring ben affleck , seem downright hitchcockian .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "an entertaining mix of period drama and flat-out farce that should please history fans .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a love for films shines through each frame and the era is recreated with obvious affection , scored to perfection with some tasty boogaloo beats .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "has an uppity musical beat that you can dance to , but its energy can't compare to the wit , humor and snappy dialogue of the original . if i want music , i'll buy the soundtrack . if i want a real movie , i'll buy the criterion dvd .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it may play well as a double feature with mainstream foreign mush like my big fat greek wedding",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a heartening tale of small victories and enduring hope .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "when compared to the usual , more somber festival entries , davis' highly personal brand of romantic comedy is a tart , smart breath of fresh air that stands out from the pack even if the picture itself is somewhat problematic .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the movie is full of fine performances , led by josef bierbichler as brecht and monica bleibtreu as helene weigel , his wife .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's technically sumptuous but also almost wildly alive .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a real clunker . a well-made , thoughtful , well-acted clunker , but a clunker nonetheless .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "\" feardotcom \" has the makings of an interesting meditation on the ethereal nature of the internet and the otherworldly energies it could channel , but it simply becomes a routine shocker .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "reminiscent of alfred hitchcock's thrillers , most of the scary parts in 'signs' occur while waiting for things to happen .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "i know i shouldn't have laughed , but hey , those farts got to my inner nine-year-old .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the primitive force of this film seems to bubble up from the vast collective memory of the combatants . it's like watching a nightmare made flesh .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "slack and uninspired , and peopled mainly by characters so unsympathetic that you're left with a sour taste in your mouth .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the low-budget full frontal was one of the year's murkiest , intentionally obscure and self-indulgent pictures , and solaris is its big-budget brother .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "this is christmas future for a lot of baby boomers .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a coming-of-age film that avoids the cartoonish clichés and sneering humor of the genre as it provides a fresh view of an old type -- the uncertain girl on the brink of womanhood .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "although trying to balance self-referential humor and a normal ol' slasher plot seemed like a decent endeavor , the result doesn't fully satisfy either the die-hard jason fans or those who can take a good joke .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": ". . . another example of how sandler is losing his touch .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the weakest of the four harry potter books has been transformed into the stronger of the two films by the thinnest of margins .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": ". . . a cinematic disaster so inadvertently sidesplitting it's worth the price of admission for the ridicule factor alone .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it's a humble effort , but spiced with wry humor and genuine pathos , especially between morgan and redgrave .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "sweet home alabama is one dumb movie , but its stupidity is so relentlessly harmless that it almost wins you over in the end .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "less cinematically powerful than quietly and deeply moving , which is powerful in itself .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it is the sheer , selfish , wound-licking , bar-scrapping doggedness of leon's struggle to face and transmute his demons that makes the movie a spirited and touching occasion , despite its patchy construction .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "as improbable as this premise may seem , abbass's understated , shining performance offers us the sense that on some elemental level , lilia deeply wants to break free of her old life .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "where this was lazy but enjoyable , a formula comedy redeemed by its stars , that is even lazier and far less enjoyable .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a crisply made movie that is no more than mildly amusing .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "anyone not into high-tech splatterfests is advised to take the warning literally , and log on to something more user-friendly .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the bottom line with nemesis is the same as it has been with all the films in the series : fans will undoubtedly enjoy it , and the uncommitted needn't waste their time on it .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "at times , however , dogtown and z-boys lapses into an insider's lingo and mindset that the uninitiated may find hard to follow , or care about .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the power of shanghai ghetto , a documentary by dana janklowicz-mann and amir mann , rests in the voices of men and women , now in their 70s , who lived there in the 1940s .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "it is , by conventional standards , a fairly terrible movie . . . but it is also weirdly fascinating , a ready-made eurotrash cult object . it is also , at times , curiously moving .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "while surprisingly sincere , this average little story is adorned with some awesome action photography and surfing .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a compelling pre-wwii drama with vivid characters and a warm , moving message .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the screenwriters dig themselves in deeper every time they toss logic and science into what is essentially a \" dungeons and dragons \" fantasy with modern military weaponry . . .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "[lee] treats his audience the same way that jim brown treats his women -- as dumb , credulous , unassuming , subordinate subjects . and lee seems just as expectant of an adoring , wide-smiling reception .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "john mctiernan's botched remake may be subtler than norman jewison's 1975 ultraviolent futuristic corporate-sports saga . it's also stupider .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "what [frei] gives us . . . is a man who uses the damage of war -- far more often than the warfare itself -- to create the kind of art shots that fill gallery shows .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the film's hero is a bore and his innocence soon becomes a questionable kind of inexcusable dumb innocence .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the film starts promisingly , but the ending is all too predictable and far too cliched to really work .",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "the film was immensely enjoyable thanks to great performances by both steve buscemi and rosario dawson . . .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "a very pretty after-school special . it's an effort to watch this movie , but it eventually pays off and is effective if you stick with it .",
+     "output": "1",
+     "metadata_split": "test"
+    },
+    {
+     "input": "like being trapped at a perpetual frat party . . . how can something so gross be so boring ?",
+     "output": "0",
+     "metadata_split": "test"
+    },
+    {
+     "input": "vampire epic succeeds as spooky action-packed trash of the highest order .",
+     "output": "1",
+     "metadata_split": "test"
+    }
+   ]
+  }
+ ]
+}
