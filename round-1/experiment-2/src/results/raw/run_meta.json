@@ -1,0 +1,44 @@
+{
+ "dataset": "cornell-movie-review-data/rotten_tomatoes",
+ "n_total": 10662,
+ "n_pool": 8529,
+ "n_test": 2133,
+ "test_label_sha256": "02394d115b0e217fbf2736c875435f64898dc365d8ebefcaa4124d57a26ad65b",
+ "seeds": 20,
+ "n_list": [
+  250,
+  1000,
+  4000,
+  "all"
+ ],
+ "e_list": [
+  0.05,
+  0.1,
+  0.2,
+  0.3
+ ],
+ "arms": [
+  "symmetric",
+  "asymmetric",
+  "mirror_asymmetric"
+ ],
+ "C_GRID": [
+  0.1,
+  0.3,
+  1,
+  3,
+  10,
+  30
+ ],
+ "ALPHA_GRID": [
+  0.01,
+  0.03,
+  0.1,
+  0.3,
+  1,
+  3
+ ],
+ "inner_folds": 3,
+ "split_seed": 0,
+ "test_frac": 0.2
+}

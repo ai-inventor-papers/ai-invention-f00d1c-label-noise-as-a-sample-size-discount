@@ -1,0 +1,54 @@
+{
+ "type": "line",
+ "title": "Predicted-positive rate under asymmetric noise (n = 4000)",
+ "xlabel": "Noise level e",
+ "ylabel": "Predicted-positive rate on balanced test set",
+ "aspect": "16:9",
+ "series": [
+  {
+   "label": "LR, asymmetric",
+   "x": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "values": [
+    0.443834974214721,
+    0.390436005625879,
+    0.2516643225503985,
+    0.023300515705578995
+   ]
+  },
+  {
+   "label": "NB, asymmetric",
+   "x": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "values": [
+    0.3904594467885607,
+    0.33204406938584147,
+    0.20126582278481014,
+    0.020745428973277073
+   ]
+  },
+  {
+   "label": "NB_noprior, asymmetric",
+   "x": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "values": [
+    0.4042194092827004,
+    0.366643225503985,
+    0.24013127051101738,
+    0.025199249882794185
+   ]
+  }
+ ]
+}

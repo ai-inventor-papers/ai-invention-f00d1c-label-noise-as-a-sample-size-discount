@@ -1,0 +1,47 @@
+{
+ "H1_NB_asym_minus_sym_drop_all_e0.30": {
+  "point": 0.1776605719643694,
+  "ci95": [
+   0.16976090014064696,
+   0.18537271448663853
+  ]
+ },
+ "H2_DiD_all_e0.30": {
+  "point": 0.042967651195499265,
+  "ci95": [
+   0.029582747304266237,
+   0.05658696671354896
+  ]
+ },
+ "H3_clean_NB_all": {
+  "point": 0.7878340365682138
+ },
+ "H3_clean_LR_all": {
+  "point": 0.7727144866385373
+ },
+ "H4_asym_all_mean_LR_minus_NB_by_grid": {
+  "0.0": -0.015119549929676585,
+  "0.05": -0.0030004688232536216,
+  "0.1": 0.009071729957805901,
+  "0.2": 0.010056258790435996,
+  "0.3": 0.02995780590717298
+ },
+ "H4_asym_all_crossover_point": 0.06242718446601939,
+ "H4_asym_all_crossover_ci95_(2000 boots)": [
+  0.05193704600484269,
+  0.07071823204419884
+ ],
+ "PLACEBO_H1_sign_flip": {
+  "trials": 400,
+  "ci_covers_zero": 375,
+  "ci_excludes_zero": 25,
+  "share_excluding_zero": 0.0625
+ },
+ "PLACEBO_H2_sign_flip": {
+  "trials": 400,
+  "ci_covers_zero": 375,
+  "ci_excludes_zero": 25,
+  "share_excluding_zero": 0.0625
+ },
+ "PLACEBO_permuted_seed_drop_mean": 0.2737224566338491
+}

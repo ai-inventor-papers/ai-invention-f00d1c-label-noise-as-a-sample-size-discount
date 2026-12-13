@@ -1,0 +1,121 @@
+{
+ "metadata": {
+  "method_name": "Label noise vs. naive Bayes and logistic regression (TF-IDF 1-2 grams)",
+  "description": "One example per (seed, training size, noise arm, noise level). Accuracy is measured on a fixed clean 20% test split; full per-model records and realised flip rates are in each example.",
+  "parameters": {
+   "C_GRID": [
+    0.1,
+    0.3,
+    1,
+    3,
+    10,
+    30
+   ],
+   "ALPHA_GRID": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1,
+    3
+   ],
+   "inner_folds": 3,
+   "n_list": [
+    250,
+    1000,
+    4000,
+    "all"
+   ],
+   "e_list": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+   ],
+   "arms": [
+    "symmetric",
+    "asymmetric",
+    "mirror_asymmetric"
+   ],
+   "seeds": 20,
+   "test_label_sha256": "02394d115b0e217fbf2736c875435f64898dc365d8ebefcaa4124d57a26ad65b",
+   "bootstrap_resamples": 10000
+  }
+ },
+ "datasets": [
+  {
+   "dataset": "rotten_tomatoes",
+   "examples": [
+    {
+     "input": "Rotten Tomatoes sentence polarity; training draw n=250 (stratified 50/50 unless n=all); label noise arm=clean, e=0.00; seed=0; models: TF-IDF(1-2 grams) with LR (C tuned), NB (alpha tuned), NB fit_pri",
+     "output": "LR test accuracy 0.6188; NB 0.6278; NB_noprior 0.6367",
+     "predict_LR": "0.6188",
+     "predict_NB": "0.6278",
+     "predict_NB_noprior": "0.6367",
+     "metadata_seed": 0,
+     "metadata_n": "250",
+     "metadata_arm": "clean",
+     "metadata_e": 0.0,
+     "metadata_flip_overall": 0.0,
+     "metadata_flip_pos_to_neg": 0.0,
+     "metadata_flip_neg_to_pos": 0.0,
+     "metadata_noisy_pos_frac": 0.5,
+     "metadata_LR_C": 10.0,
+     "metadata_NB_alpha": 0.03,
+     "metadata_NB_noprior_alpha": 0.1,
+     "metadata_LR_pred_pos_rate": 0.4899203000468823,
+     "metadata_NB_pred_pos_rate": 0.5044538209095171,
+     "metadata_NB_noprior_pred_pos_rate": 0.4974214721050164,
+     "metadata_majority_floor_acc": 0.4997655883731833,
+     "metadata_vocab_size": 5527
+    },
+    {
+     "input": "Rotten Tomatoes sentence polarity; training draw n=250 (stratified 50/50 unless n=all); label noise arm=symmetric, e=0.05; seed=0; models: TF-IDF(1-2 grams) with LR (C tuned), NB (alpha tuned), NB fit",
+     "output": "LR test accuracy 0.5640; NB 0.5846; NB_noprior 0.5959",
+     "predict_LR": "0.5640",
+     "predict_NB": "0.5846",
+     "predict_NB_noprior": "0.5959",
+     "metadata_seed": 0,
+     "metadata_n": "250",
+     "metadata_arm": "symmetric",
+     "metadata_e": 0.05,
+     "metadata_flip_overall": 0.052,
+     "metadata_flip_pos_to_neg": 0.04,
+     "metadata_flip_neg_to_pos": 0.064,
+     "metadata_noisy_pos_frac": 0.512,
+     "metadata_LR_C": 0.3,
+     "metadata_NB_alpha": 3.0,
+     "metadata_NB_noprior_alpha": 3.0,
+     "metadata_LR_pred_pos_rate": 0.7491795593061416,
+     "metadata_NB_pred_pos_rate": 0.6994842944210032,
+     "metadata_NB_noprior_pred_pos_rate": 0.5466479137365213,
+     "metadata_majority_floor_acc": 0.4997655883731833,
+     "metadata_vocab_size": 5527
+    },
+    {
+     "input": "Rotten Tomatoes sentence polarity; training draw n=250 (stratified 50/50 unless n=all); label noise arm=symmetric, e=0.10; seed=0; models: TF-IDF(1-2 grams) with LR (C tuned), NB (alpha tuned), NB fit",
+     "output": "LR test accuracy 0.5813; NB 0.5912; NB_noprior 0.5959",
+     "predict_LR": "0.5813",
+     "predict_NB": "0.5912",
+     "predict_NB_noprior": "0.5959",
+     "metadata_seed": 0,
+     "metadata_n": "250",
+     "metadata_arm": "symmetric",
+     "metadata_e": 0.1,
+     "metadata_flip_overall": 0.088,
+     "metadata_flip_pos_to_neg": 0.08,
+     "metadata_flip_neg_to_pos": 0.096,
+     "metadata_noisy_pos_frac": 0.508,
+     "metadata_LR_C": 3.0,
+     "metadata_NB_alpha": 0.1,
+     "metadata_NB_noprior_alpha": 0.1,
+     "metadata_LR_pred_pos_rate": 0.5593061415846226,
+     "metadata_NB_pred_pos_rate": 0.5513361462728551,
+     "metadata_NB_noprior_pred_pos_rate": 0.5353961556493202,
+     "metadata_majority_floor_acc": 0.4997655883731833,
+     "metadata_vocab_size": 5527
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "symmetric_e0.05": {
+  "realised": {
+   "overall": 0.049595,
+   "pos_to_neg": 0.04891,
+   "neg_to_pos": 0.05028,
+   "n_flipped": 9919
+  },
+  "expected_pos_to_neg": 0.05,
+  "expected_neg_to_pos": 0.05,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "symmetric_e0.10": {
+  "realised": {
+   "overall": 0.10028,
+   "pos_to_neg": 0.09989,
+   "neg_to_pos": 0.10067,
+   "n_flipped": 20056
+  },
+  "expected_pos_to_neg": 0.1,
+  "expected_neg_to_pos": 0.1,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "symmetric_e0.20": {
+  "realised": {
+   "overall": 0.20055,
+   "pos_to_neg": 0.20117,
+   "neg_to_pos": 0.19993,
+   "n_flipped": 40110
+  },
+  "expected_pos_to_neg": 0.2,
+  "expected_neg_to_pos": 0.2,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "symmetric_e0.30": {
+  "realised": {
+   "overall": 0.3012,
+   "pos_to_neg": 0.30139,
+   "neg_to_pos": 0.30101,
+   "n_flipped": 60240
+  },
+  "expected_pos_to_neg": 0.3,
+  "expected_neg_to_pos": 0.3,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "asymmetric_e0.05": {
+  "realised": {
+   "overall": 0.049935,
+   "pos_to_neg": 0.07464,
+   "neg_to_pos": 0.02523,
+   "n_flipped": 9987
+  },
+  "expected_pos_to_neg": 0.07500000000000001,
+  "expected_neg_to_pos": 0.025,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "asymmetric_e0.10": {
+  "realised": {
+   "overall": 0.1002,
+   "pos_to_neg": 0.15012,
+   "neg_to_pos": 0.05028,
+   "n_flipped": 20040
+  },
+  "expected_pos_to_neg": 0.15000000000000002,
+  "expected_neg_to_pos": 0.05,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "asymmetric_e0.20": {
+  "realised": {
+   "overall": 0.20103,
+   "pos_to_neg": 0.30139,
+   "neg_to_pos": 0.10067,
+   "n_flipped": 40206
+  },
+  "expected_pos_to_neg": 0.30000000000000004,
+  "expected_neg_to_pos": 0.1,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "asymmetric_e0.30": {
+  "realised": {
+   "overall": 0.300535,
+   "pos_to_neg": 0.45111,
+   "neg_to_pos": 0.14996,
+   "n_flipped": 60107
+  },
+  "expected_pos_to_neg": 0.44999999999999996,
+  "expected_neg_to_pos": 0.15,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "mirror_asymmetric_e0.05": {
+  "realised": {
+   "overall": 0.05009,
+   "pos_to_neg": 0.02478,
+   "neg_to_pos": 0.0754,
+   "n_flipped": 10018
+  },
+  "expected_pos_to_neg": 0.025,
+  "expected_neg_to_pos": 0.07500000000000001,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "mirror_asymmetric_e0.10": {
+  "realised": {
+   "overall": 0.099435,
+   "pos_to_neg": 0.04891,
+   "neg_to_pos": 0.14996,
+   "n_flipped": 19887
+  },
+  "expected_pos_to_neg": 0.05,
+  "expected_neg_to_pos": 0.15000000000000002,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "mirror_asymmetric_e0.20": {
+  "realised": {
+   "overall": 0.20045,
+   "pos_to_neg": 0.09989,
+   "neg_to_pos": 0.30101,
+   "n_flipped": 40090
+  },
+  "expected_pos_to_neg": 0.1,
+  "expected_neg_to_pos": 0.30000000000000004,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "mirror_asymmetric_e0.30": {
+  "realised": {
+   "overall": 0.299705,
+   "pos_to_neg": 0.15012,
+   "neg_to_pos": 0.44929,
+   "n_flipped": 59941
+  },
+  "expected_pos_to_neg": 0.15,
+  "expected_neg_to_pos": 0.44999999999999996,
+  "within_0.5pt": true,
+  "overall_within_0.5pt_of_e": true
+ },
+ "training_draw_overall_asymmetric_e0.30": 0.2995,
+ "training_draw_overall_mirror_asymmetric_e0.30": 0.306,
+ "all_flip_probabilities_below_0.5": true,
+ "selfcheck_pass": true
+}
