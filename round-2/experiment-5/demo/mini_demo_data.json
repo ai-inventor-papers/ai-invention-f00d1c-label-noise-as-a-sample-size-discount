@@ -1,0 +1,613 @@
+{
+ "description": "Curated 100-review subset (50 positive, 50 negative, stratified random sample, seed 20260101) of the Rotten Tomatoes sentence-polarity corpus, for the notebook demo.",
+ "dataset": "cornell-movie-review-data/rotten_tomatoes",
+ "n_total": 100,
+ "n_pos_total": 50,
+ "n_neg_total": 50,
+ "source_rows": [
+  {
+   "split": "train",
+   "row": 2
+  },
+  {
+   "split": "train",
+   "row": 58
+  },
+  {
+   "split": "train",
+   "row": 233
+  },
+  {
+   "split": "train",
+   "row": 300
+  },
+  {
+   "split": "train",
+   "row": 310
+  },
+  {
+   "split": "train",
+   "row": 886
+  },
+  {
+   "split": "train",
+   "row": 1227
+  },
+  {
+   "split": "train",
+   "row": 1288
+  },
+  {
+   "split": "train",
+   "row": 1351
+  },
+  {
+   "split": "train",
+   "row": 1399
+  },
+  {
+   "split": "train",
+   "row": 1563
+  },
+  {
+   "split": "train",
+   "row": 1696
+  },
+  {
+   "split": "train",
+   "row": 1767
+  },
+  {
+   "split": "train",
+   "row": 1883
+  },
+  {
+   "split": "train",
+   "row": 2029
+  },
+  {
+   "split": "train",
+   "row": 2051
+  },
+  {
+   "split": "train",
+   "row": 2130
+  },
+  {
+   "split": "train",
+   "row": 2315
+  },
+  {
+   "split": "train",
+   "row": 2389
+  },
+  {
+   "split": "train",
+   "row": 2425
+  },
+  {
+   "split": "train",
+   "row": 2446
+  },
+  {
+   "split": "train",
+   "row": 2479
+  },
+  {
+   "split": "train",
+   "row": 2539
+  },
+  {
+   "split": "train",
+   "row": 2620
+  },
+  {
+   "split": "train",
+   "row": 2649
+  },
+  {
+   "split": "train",
+   "row": 2724
+  },
+  {
+   "split": "train",
+   "row": 2791
+  },
+  {
+   "split": "train",
+   "row": 3111
+  },
+  {
+   "split": "train",
+   "row": 3248
+  },
+  {
+   "split": "train",
+   "row": 3341
+  },
+  {
+   "split": "train",
+   "row": 3442
+  },
+  {
+   "split": "train",
+   "row": 3478
+  },
+  {
+   "split": "train",
+   "row": 3529
+  },
+  {
+   "split": "train",
+   "row": 3552
+  },
+  {
+   "split": "train",
+   "row": 3656
+  },
+  {
+   "split": "train",
+   "row": 3791
+  },
+  {
+   "split": "train",
+   "row": 3894
+  },
+  {
+   "split": "train",
+   "row": 3896
+  },
+  {
+   "split": "train",
+   "row": 4061
+  },
+  {
+   "split": "train",
+   "row": 4125
+  },
+  {
+   "split": "train",
+   "row": 4161
+  },
+  {
+   "split": "train",
+   "row": 4164
+  },
+  {
+   "split": "train",
+   "row": 4466
+  },
+  {
+   "split": "train",
+   "row": 4511
+  },
+  {
+   "split": "train",
+   "row": 4588
+  },
+  {
+   "split": "train",
+   "row": 4635
+  },
+  {
+   "split": "train",
+   "row": 4666
+  },
+  {
+   "split": "train",
+   "row": 4873
+  },
+  {
+   "split": "train",
+   "row": 5222
+  },
+  {
+   "split": "train",
+   "row": 5368
+  },
+  {
+   "split": "train",
+   "row": 5383
+  },
+  {
+   "split": "train",
+   "row": 5905
+  },
+  {
+   "split": "train",
+   "row": 5979
+  },
+  {
+   "split": "train",
+   "row": 6237
+  },
+  {
+   "split": "train",
+   "row": 6253
+  },
+  {
+   "split": "train",
+   "row": 6274
+  },
+  {
+   "split": "train",
+   "row": 6306
+  },
+  {
+   "split": "train",
+   "row": 6318
+  },
+  {
+   "split": "train",
+   "row": 6418
+  },
+  {
+   "split": "train",
+   "row": 6588
+  },
+  {
+   "split": "train",
+   "row": 6624
+  },
+  {
+   "split": "train",
+   "row": 6716
+  },
+  {
+   "split": "train",
+   "row": 6822
+  },
+  {
+   "split": "train",
+   "row": 6997
+  },
+  {
+   "split": "train",
+   "row": 7019
+  },
+  {
+   "split": "train",
+   "row": 7044
+  },
+  {
+   "split": "train",
+   "row": 7226
+  },
+  {
+   "split": "train",
+   "row": 7334
+  },
+  {
+   "split": "train",
+   "row": 7361
+  },
+  {
+   "split": "train",
+   "row": 7615
+  },
+  {
+   "split": "train",
+   "row": 7688
+  },
+  {
+   "split": "train",
+   "row": 7876
+  },
+  {
+   "split": "train",
+   "row": 7985
+  },
+  {
+   "split": "train",
+   "row": 8009
+  },
+  {
+   "split": "train",
+   "row": 8300
+  },
+  {
+   "split": "train",
+   "row": 8464
+  },
+  {
+   "split": "train",
+   "row": 8493
+  },
+  {
+   "split": "validation",
+   "row": 8582
+  },
+  {
+   "split": "validation",
+   "row": 8616
+  },
+  {
+   "split": "validation",
+   "row": 8641
+  },
+  {
+   "split": "validation",
+   "row": 8880
+  },
+  {
+   "split": "validation",
+   "row": 8912
+  },
+  {
+   "split": "validation",
+   "row": 9054
+  },
+  {
+   "split": "validation",
+   "row": 9058
+  },
+  {
+   "split": "validation",
+   "row": 9162
+  },
+  {
+   "split": "validation",
+   "row": 9280
+  },
+  {
+   "split": "validation",
+   "row": 9348
+  },
+  {
+   "split": "validation",
+   "row": 9359
+  },
+  {
+   "split": "validation",
+   "row": 9385
+  },
+  {
+   "split": "validation",
+   "row": 9474
+  },
+  {
+   "split": "test",
+   "row": 10040
+  },
+  {
+   "split": "test",
+   "row": 10147
+  },
+  {
+   "split": "test",
+   "row": 10247
+  },
+  {
+   "split": "test",
+   "row": 10249
+  },
+  {
+   "split": "test",
+   "row": 10334
+  },
+  {
+   "split": "test",
+   "row": 10368
+  },
+  {
+   "split": "test",
+   "row": 10400
+  },
+  {
+   "split": "test",
+   "row": 10426
+  },
+  {
+   "split": "test",
+   "row": 10524
+  },
+  {
+   "split": "test",
+   "row": 10554
+  }
+ ],
+ "texts": [
+  "effective but too-tepid biopic",
+  "you'd think by now america would have had enough of plucky british eccentrics with hearts of gold . yet the act is still charming here .",
+  "denis and co-writer michele petin's impeccable screenplay penetrates with a rawness that that is both unflinching and tantalizing . lead provocatuers testud and parmentier give superlative performances",
+  "morton is , as usual , brilliant .",
+  "finally , a genre movie that delivers -- in a couple of genres , no less .",
+  "the actors are so terrific at conveying their young angst , we do indeed feel for them .",
+  "one of creepiest , scariest movies to come along in a long , long time , easily rivaling blair witch or the others .",
+  "is this love or is it masochism ? binoche makes it interesting trying to find out .",
+  "aside from minor tinkering , this is the same movie you probably loved in 1994 , except that it looks even better .",
+  "i have no way of knowing exactly how much is exaggeration , but i've got a creepy feeling that the film is closer to the mark than i want to believe .",
+  "opening with some contrived banter , cliches and some loose ends , the screenplay only comes into its own in the second half .",
+  "as comedic spotlights go , notorious c . h . o . hits all the verbal marks it should .",
+  "the result is more depressing than liberating , but it's never boring .",
+  "vividly conveys the passion , creativity , and fearlessness of one of mexico's most colorful and controversial artists -- a captivating drama that will speak to the nonconformist in us all .",
+  "\" red dragon \" is entertaining . an obvious copy of one of the best films ever made , how could it not be ? but it is entertaining on an inferior level . it is a popcorn film , not a must-own , or even a must-see .",
+  "psychologically revealing .",
+  "it's an often-cute film but either needs more substance to fill the time or some judicious editing .",
+  "twist open the ouzo ! it's time to let your hair down  greek style . a vibrant whirlwind of love , family and all that goes with it , my big fat greek wedding is a non-stop funny feast of warmth , colour and cringe .",
+  "a photographic marvel of sorts , and it's certainly an invaluable record of that special fishy community .",
+  "it's a square , sentimental drama that satisfies , as comfort food often can .",
+  "an engrossing portrait of a man whose engaging manner and flamboyant style made him a truly larger-than-life character .",
+  "for veggietales fans , this is more appetizing than a side dish of asparagus . if you're not a fan , it might be like trying to eat brussels sprouts .",
+  "pretty good little movie .",
+  "the riveting performances by the incredibly flexible cast make love a joy to behold .",
+  "'film aficionados cannot help but love cinema paradiso , whether the original version or new director's cut . '",
+  "compared to his series of spectacular belly flops both on and off the screen , runteldat is something of a triumph .",
+  "i liked it because it was so endlessly , grotesquely , inventive .",
+  "it is scott's convincing portrayal of roger the sad cad that really gives the film its oomph .",
+  "i am highly amused by the idea that we have come to a point in society where it has been deemed important enough to make a film in which someone has to be hired to portray richard dawson .",
+  "it's immensely ambitious , different than anything that's been done before and amazingly successful in terms of what it's trying to do .",
+  "one of those rare films that come by once in a while with flawless amounts of acting , direction , story and pace .",
+  "for 95 often hilarious minutes , [cho] riffs on the diciness of colonics , on straight versus gay personal ads , on how men would act if they had periods , and on the perils of a certain outré sexual practice .",
+  "like a skillful fisher , the director uses the last act to reel in the audience since its poignancy hooks us completely .",
+  "the first half bursts with a goofy energy previous disney films only used for a few minutes here and there .",
+  "a devastating indictment of unbridled greed and materalism .",
+  "a burst of color , music , and dance that only the most practiced curmudgeon could fail to crack a smile at .",
+  "brosnan gives a portrayal as solid and as perfect as his outstanding performance as bond in die another day .",
+  "the movie is . . . very funny as you peek at it through the fingers in front of your eyes .",
+  "mostly works because of the universal themes , earnest performances . . . and excellent use of music by india's popular gulzar and jagjit singh .",
+  "there's something about a marching band that gets me where i live .",
+  "both grant and hoult carry the movie because they are believable as people -- flawed , assured of the wrong things , and scared to admit how much they may really need the company of others .",
+  "like mike is a harmlessly naïve slice of b-ball fantasy , fit for filling in during the real nba's off-season .",
+  "imagine kevin smith , the blasphemous bad boy of suburban jersey , if he were stripped of most of his budget and all of his sense of humor . the result might look like vulgar .",
+  "unfortunately , it's also not very good . especially compared with the television series that inspired the movie .",
+  "only those most addicted to film violence in all its forms will find anything here to appreciate .",
+  "77 minutes of pokemon may not last 4ever , it just seems like it does . my only wish is that celebi could take me back to a time before i saw this movie and i could just skip it .",
+  "the script becomes lifeless and falls apart like a cheap lawn chair .",
+  "its one-sidedness . . . flirts with propaganda .",
+  "a simpler , leaner treatment would have been preferable ; after all , being about nothing is sometimes funnier than being about something .",
+  "a dreary movie .",
+  "'god help us , but capra and cooper are rolling over in their graves . '",
+  "made with no discernible craft and monstrously sanctimonious in dealing with childhood loss .",
+  "there's something with potential here , but the movie decides , like lavinia , to go the conservative route .",
+  "historical dramas fused with love triangle is a well worn conceit . but this films lacks the passion required to sell the material .",
+  "mattei is tiresomely grave and long-winded , as if circularity itself indicated profundity .",
+  "the film flat lines when it should peak and is more missed opportunity and trifle than dark , decadent truffle .",
+  "cry havoc and let slip the dogs of cheese , indeed .",
+  "the film takes too long getting to the good stuff , then takes too long figuring out what to do next .",
+  "i hated every minute of it .",
+  "feeble comedy .",
+  "when perry fists a bull at the moore farm , it's only a matter of time before he gets the upper hand in matters of the heart .",
+  "it doesn't help that the director and cinematographer stephen kazmierski shoot on grungy video , giving the whole thing a dirty , tasteless feel .",
+  "it doesn't quite work , but there's enough here to make us look forward to the russos' next offering .",
+  "the film's bathos often overwhelms what could have been a more multifaceted look at this interesting time and place .",
+  "ordinary melodrama that is heavy on religious symbols but wafer-thin on dramatic substance",
+  "bad beyond belief and ridiculous beyond description .",
+  ". . . this movie has a glossy coat of action movie excess while remaining heartless at its core .",
+  "this isn't a movie ; it's a symptom .",
+  "it's just weirdness for the sake of weirdness , and where human nature should be ingratiating , it's just grating .",
+  "the good is very , very good . . . the rest runs from mildly unimpressive to despairingly awful .",
+  "one of the most highly-praised disappointments i've had the misfortune to watch in quite some time .",
+  "a thoroughly awful movie--dumb , narratively chaotic , visually sloppy . . . a weird amalgam of 'the thing' and a geriatric 'scream . '",
+  "according to the script , grant and bullock's characters are made for each other . but you'd never guess that from the performances .",
+  "this mistaken-identity picture is so film-culture referential that the final product is a ghost .",
+  "gets the look and the period trappings right , but it otherwise drowns in a sea of visual and verbal clichés .",
+  "the problem , amazingly enough , is the screenplay .",
+  ". . . familiar and predictable , and 4/5ths of it might as well have come from a xerox machine rather than ( writer-director ) franc . reyes' word processor .",
+  "there's absolutely no reason why blue crush , a late-summer surfer girl entry , should be as entertaining as it is",
+  "one of the most original american productions this year , you'll find yourself remembering this refreshing visit to a sunshine state .",
+  "bill morrison's decasia is uncompromising , difficult and unbearably beautiful .",
+  "the cast is phenomenal , especially the women .",
+  "exhilarating , funny and fun .",
+  "feels untidily honest .",
+  "what lifts the film high above run-of-the-filth gangster flicks is its refusal to recognise any of the signposts , as if discovering a way through to the bitter end without a map .",
+  "how much you are moved by the emotional tumult of [françois and michèle's] relationship depends a lot on how interesting and likable you find them .",
+  "i'm not sure which will take longer to heal : the welt on johnny knoxville's stomach from a riot-control projectile or my own tortured psyche .",
+  "i liked the original short story but this movie , even at an hour and twenty-some minutes , it's too long and it goes nowhere .",
+  "this is the kind of movie where the big scene is a man shot out of a cannon into a vat of ice cream .",
+  "whether quitting will prove absorbing to american audiences is debatable .",
+  "yet another genre exercise , gangster no . 1 is as generic as its title .",
+  "one of those joyous films that leaps over national boundaries and celebrates universal human nature .",
+  "ice age is the first computer-generated feature cartoon to feel like other movies , and that makes for some glacial pacing early on .",
+  "too bad writer-director adam rifkin situates it all in a plot as musty as one of the golden eagle's carpets .",
+  "the movie is genial but never inspired , and little about it will stay with you .",
+  "you can tell almost immediately that welcome to collinwood isn't going to jell .",
+  "nearly all the fundamentals you take for granted in most films are mishandled here .",
+  "ultimately , sarah's dedication to finding her husband seems more psychotic than romantic , and nothing in the movie makes a convincing case that one woman's broken heart outweighs all the loss we witness .",
+  "never decides whether it wants to be a black comedy , drama , melodrama or some combination of the three .",
+  "this feature is about as necessary as a hole in the head",
+  "the histrionic muse still eludes madonna and , playing a charmless witch , she is merely a charmless witch ."
+ ],
+ "labels": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}
