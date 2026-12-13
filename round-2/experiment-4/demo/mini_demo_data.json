@@ -1,0 +1,607 @@
+{
+ "dataset": "cornell-movie-review-data/rotten_tomatoes",
+ "description": "Curated demo subset: 100 Rotten Tomatoes snippets (50 pos, 50 neg), sampled with numpy default_rng(0) from the 10,662-snippet pool (HF train, validation, test concatenated). Kept in pool order. pool_index gives the position in the full pool.",
+ "pool_size_full": 10662,
+ "examples": [
+  {
+   "pool_index": 14,
+   "split": "train",
+   "text": "ultimately , it ponders the reasons we need stories so much .",
+   "label": 1
+  },
+  {
+   "pool_index": 28,
+   "split": "train",
+   "text": "at about 95 minutes , treasure planet maintains a brisk pace as it races through the familiar story . however , it lacks grandeur and that epic quality often associated with stevenson's tale as well as with earlier disney efforts .",
+   "label": 1
+  },
+  {
+   "pool_index": 44,
+   "split": "train",
+   "text": "the film makes a strong case for the importance of the musicians in creating the motown sound .",
+   "label": 1
+  },
+  {
+   "pool_index": 87,
+   "split": "train",
+   "text": "director kapur is a filmmaker with a real flair for epic landscapes and adventure , and this is a better film than his earlier english-language movie , the overpraised elizabeth .",
+   "label": 1
+  },
+  {
+   "pool_index": 117,
+   "split": "train",
+   "text": "between the drama of cube ? s personal revelations regarding what the shop means in the big picture , iconic characters gambol fluidly through the story , with charming results .",
+   "label": 1
+  },
+  {
+   "pool_index": 150,
+   "split": "train",
+   "text": "enormously likable , partly because it is aware of its own grasp of the absurd .",
+   "label": 1
+  },
+  {
+   "pool_index": 178,
+   "split": "train",
+   "text": "thoroughly enjoyable .",
+   "label": 1
+  },
+  {
+   "pool_index": 216,
+   "split": "train",
+   "text": "purely propaganda , a work of unabashed hero worship , it is nonetheless -- and likely inadvertently -- a timely and invaluable implicit reminder of the role that u . s . foreign policy has played in the rise of castro .",
+   "label": 1
+  },
+  {
+   "pool_index": 397,
+   "split": "train",
+   "text": "one hour photo is an intriguing snapshot of one man and his delusions ; it's just too bad it doesn't have more flashes of insight .",
+   "label": 1
+  },
+  {
+   "pool_index": 427,
+   "split": "train",
+   "text": "there are moments in this account of the life of artist frida kahlo that are among cinema's finest this year . unfortunately , they're sandwiched in between the most impossibly dry account of kahlo's life imaginable .",
+   "label": 1
+  },
+  {
+   "pool_index": 474,
+   "split": "train",
+   "text": "maguire is a surprisingly effective peter/spider-man .",
+   "label": 1
+  },
+  {
+   "pool_index": 661,
+   "split": "train",
+   "text": "no wonder they're talking about \" talk to her . \" it's astonishing .",
+   "label": 1
+  },
+  {
+   "pool_index": 927,
+   "split": "train",
+   "text": "makes an aborbing if arguable case for the man's greatness .",
+   "label": 1
+  },
+  {
+   "pool_index": 933,
+   "split": "train",
+   "text": "mixes likeable personalities , inventive photography and cutting , and wall-to-wall toe-tapping music to paint a picture of a subculture that is at once exhilarating , silly , perverse , hopeful and always fun .",
+   "label": 1
+  },
+  {
+   "pool_index": 1371,
+   "split": "train",
+   "text": "moretti's compelling anatomy of grief and the difficult process of adapting to loss .",
+   "label": 1
+  },
+  {
+   "pool_index": 1425,
+   "split": "train",
+   "text": "few films capture so perfectly the hopes and dreams of little boys on baseball fields as well as the grown men who sit in the stands .",
+   "label": 1
+  },
+  {
+   "pool_index": 1470,
+   "split": "train",
+   "text": "cool ? this movie is a snow emergency .",
+   "label": 1
+  },
+  {
+   "pool_index": 1594,
+   "split": "train",
+   "text": "by no means a slam-dunk and sure to ultimately disappoint the action fans who will be moved to the edge of their seats by the dynamic first act , it still comes off as a touching , transcendent love story .",
+   "label": 1
+  },
+  {
+   "pool_index": 1627,
+   "split": "train",
+   "text": "fun and nimble .",
+   "label": 1
+  },
+  {
+   "pool_index": 2091,
+   "split": "train",
+   "text": "a documentary to make the stones weep -- as shameful as it is scary .",
+   "label": 1
+  },
+  {
+   "pool_index": 2146,
+   "split": "train",
+   "text": "the huskies are beautiful , the border collie is funny and the overall feeling is genial and decent .",
+   "label": 1
+  },
+  {
+   "pool_index": 2249,
+   "split": "train",
+   "text": "a culture-clash comedy that , in addition to being very funny , captures some of the discomfort and embarrassment of being a bumbling american in europe .",
+   "label": 1
+  },
+  {
+   "pool_index": 2559,
+   "split": "train",
+   "text": "it's a tour de force , written and directed so quietly that it's implosion rather than explosion you fear .",
+   "label": 1
+  },
+  {
+   "pool_index": 2666,
+   "split": "train",
+   "text": "it's a perfect show of respect to just one of those underrated professionals who deserve but rarely receive it .",
+   "label": 1
+  },
+  {
+   "pool_index": 2700,
+   "split": "train",
+   "text": "another love story in 2002's remarkable procession of sweeping pictures that have reinvigorated the romance genre .",
+   "label": 1
+  },
+  {
+   "pool_index": 2800,
+   "split": "train",
+   "text": "manages to be wholesome and subversive at the same time .",
+   "label": 1
+  },
+  {
+   "pool_index": 2878,
+   "split": "train",
+   "text": "it's virtually impossible to like any of these despicable characters .",
+   "label": 1
+  },
+  {
+   "pool_index": 2880,
+   "split": "train",
+   "text": "even through its flaws , revolution #9 proves to be a compelling , interestingly told film .",
+   "label": 1
+  },
+  {
+   "pool_index": 2942,
+   "split": "train",
+   "text": ". . . manages to fall closer in quality to silence than to the abysmal hannibal .",
+   "label": 1
+  },
+  {
+   "pool_index": 2967,
+   "split": "train",
+   "text": "this one is not nearly as dreadful as expected . in fact , it's quite fun in places .",
+   "label": 1
+  },
+  {
+   "pool_index": 3212,
+   "split": "train",
+   "text": "it establishes its ominous mood and tension swiftly , and if the suspense never rises to a higher level , it is nevertheless maintained throughout .",
+   "label": 1
+  },
+  {
+   "pool_index": 3280,
+   "split": "train",
+   "text": "at times the guys taps into some powerful emotions , but this kind of material is more effective on stage . it's not a motion picture ; it's an utterly static picture .",
+   "label": 1
+  },
+  {
+   "pool_index": 3349,
+   "split": "train",
+   "text": "there's just something about watching a squad of psychopathic underdogs whale the tar out of unsuspecting lawmen that reaches across time and distance .",
+   "label": 1
+  },
+  {
+   "pool_index": 3365,
+   "split": "train",
+   "text": "one of the smarter offerings the horror genre has produced in recent memory , even if it's far tamer than advertised .",
+   "label": 1
+  },
+  {
+   "pool_index": 3436,
+   "split": "train",
+   "text": "there is a strong directorial stamp on every frame of this stylish film that is able to visualize schizophrenia but is still confident enough to step back and look at the sick character with a sane eye .",
+   "label": 1
+  },
+  {
+   "pool_index": 3448,
+   "split": "train",
+   "text": "despite its floating narrative , this is a remarkably accessible and haunting film .",
+   "label": 1
+  },
+  {
+   "pool_index": 3558,
+   "split": "train",
+   "text": ". . . the kind of entertainment that parents love to have their kids see .",
+   "label": 1
+  },
+  {
+   "pool_index": 3572,
+   "split": "train",
+   "text": "simply and eloquently articulates the tangled feelings of particular new yorkers deeply touched by an unprecedented tragedy .",
+   "label": 1
+  },
+  {
+   "pool_index": 3864,
+   "split": "train",
+   "text": "spectacularly beautiful , not to mention mysterious , sensual , emotionally intense , and replete with virtuoso throat-singing .",
+   "label": 1
+  },
+  {
+   "pool_index": 3875,
+   "split": "train",
+   "text": "though jackson doesn't always succeed in integrating the characters in the foreground into the extraordinarily rich landscape , it must be said that he is an imaginative filmmaker who can see the forest for the trees .",
+   "label": 1
+  },
+  {
+   "pool_index": 4061,
+   "split": "train",
+   "text": "mostly works because of the universal themes , earnest performances . . . and excellent use of music by india's popular gulzar and jagjit singh .",
+   "label": 1
+  },
+  {
+   "pool_index": 4523,
+   "split": "train",
+   "text": "to build a feel-good fantasy around a vain dictator-madman is off-putting , to say the least , not to mention inappropriate and wildly undeserved .",
+   "label": 0
+  },
+  {
+   "pool_index": 4540,
+   "split": "train",
+   "text": "why spend $9 on the same stuff you can get for a buck or so in that greasy little vidgame pit in the theater lobby ?",
+   "label": 0
+  },
+  {
+   "pool_index": 4574,
+   "split": "train",
+   "text": "it won't harm anyone , but neither can i think of a very good reason to rush right out and see it . after all , it'll probably be in video stores by christmas , and it might just be better suited to a night in the living room than a night at the movies .",
+   "label": 0
+  },
+  {
+   "pool_index": 4684,
+   "split": "train",
+   "text": "it's not so much a movie as a joint promotion for the national basketball association and teenaged rap and adolescent poster-boy lil' bow wow .",
+   "label": 0
+  },
+  {
+   "pool_index": 4746,
+   "split": "train",
+   "text": "low rent from frame one .",
+   "label": 0
+  },
+  {
+   "pool_index": 4826,
+   "split": "train",
+   "text": "while van wilder may not be the worst national lampoon film , it's far from being this generation's animal house .",
+   "label": 0
+  },
+  {
+   "pool_index": 5060,
+   "split": "train",
+   "text": "trailer park magnolia : too long , too cutesy , too sure of its own importance , and possessed of that peculiar tension of being too dense & about nothing at all .",
+   "label": 0
+  },
+  {
+   "pool_index": 5308,
+   "split": "train",
+   "text": "not once does it come close to being exciting .",
+   "label": 0
+  },
+  {
+   "pool_index": 5318,
+   "split": "train",
+   "text": "so brisk is wang's pacing that none of the excellent cast are given air to breathe .",
+   "label": 0
+  },
+  {
+   "pool_index": 5325,
+   "split": "train",
+   "text": "shreve's graceful dual narrative gets clunky on the screen , and we keep getting torn away from the compelling historical tale to a less-compelling soap opera .",
+   "label": 0
+  },
+  {
+   "pool_index": 5487,
+   "split": "train",
+   "text": "makes a joke out of car chases for an hour and then gives us half an hour of car chases .",
+   "label": 0
+  },
+  {
+   "pool_index": 5530,
+   "split": "train",
+   "text": "normally , rohmer's talky films fascinate me , but when he moves his setting to the past , and relies on a historical text , he loses the richness of characterization that makes his films so memorable .",
+   "label": 0
+  },
+  {
+   "pool_index": 5851,
+   "split": "train",
+   "text": "if the movie succeeds in instilling a wary sense of 'there but for the grace of god , ' it is far too self-conscious to draw you deeply into its world .",
+   "label": 0
+  },
+  {
+   "pool_index": 5937,
+   "split": "train",
+   "text": "on the bright side , it contains jesse ventura's best work since the xfl .",
+   "label": 0
+  },
+  {
+   "pool_index": 6043,
+   "split": "train",
+   "text": "it's slow -- very , very slow . it's not the ultimate depression-era gangster movie . that's pure pr hype .",
+   "label": 0
+  },
+  {
+   "pool_index": 6207,
+   "split": "train",
+   "text": "the most hopelessly monotonous film of the year , noteworthy only for the gimmick of being filmed as a single unbroken 87-minute take .",
+   "label": 0
+  },
+  {
+   "pool_index": 6382,
+   "split": "train",
+   "text": "marries the amateurishness of the blair witch project with the illogic of series 7 : the contenders to create a completely crass and forgettable movie .",
+   "label": 0
+  },
+  {
+   "pool_index": 6410,
+   "split": "train",
+   "text": "every good actor needs to do his or her own hamlet . for benigni it wasn't shakespeare whom he wanted to define his career with but pinocchio . it might as well have been problem child iv .",
+   "label": 0
+  },
+  {
+   "pool_index": 6448,
+   "split": "train",
+   "text": "a compendium of solondz's own worst instincts in under 90 minutes .",
+   "label": 0
+  },
+  {
+   "pool_index": 6611,
+   "split": "train",
+   "text": "the whole damn thing is ripe for the jerry springer crowd . it's all pretty cynical and condescending , too .",
+   "label": 0
+  },
+  {
+   "pool_index": 6649,
+   "split": "train",
+   "text": "bullock's complete lack of focus and ability quickly derails the film",
+   "label": 0
+  },
+  {
+   "pool_index": 6792,
+   "split": "train",
+   "text": "if you're looking for comedy to be served up , better look elsewhere .",
+   "label": 0
+  },
+  {
+   "pool_index": 6980,
+   "split": "train",
+   "text": "a standard haunted house tale transplanted to the high seas .",
+   "label": 0
+  },
+  {
+   "pool_index": 7288,
+   "split": "train",
+   "text": "with generic sets and b-grade special effects , jason is about as convincing on the sci-fi front as tv's defunct cleopatra 2525 .",
+   "label": 0
+  },
+  {
+   "pool_index": 7301,
+   "split": "train",
+   "text": "[newton]wanders through charlie completely unaware she needs to show some presence and star quality .",
+   "label": 0
+  },
+  {
+   "pool_index": 7346,
+   "split": "train",
+   "text": "i hate this movie",
+   "label": 0
+  },
+  {
+   "pool_index": 7573,
+   "split": "train",
+   "text": "sweet home alabama is one dumb movie , but its stupidity is so relentlessly harmless that it almost wins you over in the end .",
+   "label": 0
+  },
+  {
+   "pool_index": 7614,
+   "split": "train",
+   "text": "would that greengrass had gone a tad less for grit and a lot more for intelligibility .",
+   "label": 0
+  },
+  {
+   "pool_index": 7651,
+   "split": "train",
+   "text": "the problem with movies about angels is they have a tendency to slip into hokum . a rumor of angels doesn't just slip -- it avalanches into forced fuzziness .",
+   "label": 0
+  },
+  {
+   "pool_index": 7816,
+   "split": "train",
+   "text": "sodden and glum , even in those moments where it's supposed to feel funny and light .",
+   "label": 0
+  },
+  {
+   "pool_index": 7835,
+   "split": "train",
+   "text": "this film was made by and for those folks who collect the serial killer cards and are fascinated by the mere suggestion of serial killers . for the rest of us , sitting through dahmer's two hours amounts to little more than punishment .",
+   "label": 0
+  },
+  {
+   "pool_index": 8002,
+   "split": "train",
+   "text": "the irony is that this film's cast is uniformly superb ; their performances could have -- should have -- been allowed to stand on their own .",
+   "label": 0
+  },
+  {
+   "pool_index": 8296,
+   "split": "train",
+   "text": "a low-budget affair , tadpole was shot on digital video , and the images often look smeary and blurry , to the point of distraction . then again , in a better movie , you might not have noticed .",
+   "label": 0
+  },
+  {
+   "pool_index": 8330,
+   "split": "train",
+   "text": "god is great , the movie's not .",
+   "label": 0
+  },
+  {
+   "pool_index": 8333,
+   "split": "train",
+   "text": "a 'girls gone wild' video for the boho art-house crowd , the burning sensation isn't a definitive counter-cultural document -- its makers aren't removed and inquisitive enough for that .",
+   "label": 0
+  },
+  {
+   "pool_index": 8424,
+   "split": "train",
+   "text": "director elie chouraqui , who co-wrote the script , catches the chaotic horror of war , but why bother if you're going to subjugate truth to the tear-jerking demands of soap opera ?",
+   "label": 0
+  },
+  {
+   "pool_index": 8450,
+   "split": "train",
+   "text": "chalk it up as the worst kind of hubristic folly .",
+   "label": 0
+  },
+  {
+   "pool_index": 8483,
+   "split": "train",
+   "text": "this is a heartfelt story . . . it just isn't a very involving one .",
+   "label": 0
+  },
+  {
+   "pool_index": 8568,
+   "split": "validation",
+   "text": "broomfield reminds us that beneath the hype , the celebrity , the high life , the conspiracies and the mystery there were once a couple of bright young men -- promising , talented , charismatic and tragically doomed .",
+   "label": 1
+  },
+  {
+   "pool_index": 8591,
+   "split": "validation",
+   "text": "that jack nicholson makes this man so watchable is a tribute not only to his craft , but to his legend .",
+   "label": 1
+  },
+  {
+   "pool_index": 8757,
+   "split": "validation",
+   "text": "a harrowing account of a psychological breakdown .",
+   "label": 1
+  },
+  {
+   "pool_index": 8762,
+   "split": "validation",
+   "text": "it may scream low budget , but this charmer has a spirit that cannot be denied .",
+   "label": 1
+  },
+  {
+   "pool_index": 8815,
+   "split": "validation",
+   "text": "engages us in constant fits of laughter , until we find ourselves surprised at how much we care about the story , and end up walking out not only satisfied but also somewhat touched .",
+   "label": 1
+  },
+  {
+   "pool_index": 8852,
+   "split": "validation",
+   "text": "it's a rollicking adventure for you and all your mateys , regardless of their ages .",
+   "label": 1
+  },
+  {
+   "pool_index": 9196,
+   "split": "validation",
+   "text": "it briefly flirts with player masochism , but the point of real interest - audience sadism -- is evaded completely .",
+   "label": 0
+  },
+  {
+   "pool_index": 9351,
+   "split": "validation",
+   "text": "hawke's film , a boring , pretentious waste of nearly two hours , doesn't tell you anything except that the chelsea hotel today is populated by whiny , pathetic , starving and untalented artistes .",
+   "label": 0
+  },
+  {
+   "pool_index": 9432,
+   "split": "validation",
+   "text": "dismally dull sci-fi comedy .",
+   "label": 0
+  },
+  {
+   "pool_index": 9530,
+   "split": "validation",
+   "text": "get out your pooper-scoopers .",
+   "label": 0
+  },
+  {
+   "pool_index": 9538,
+   "split": "validation",
+   "text": "the fourth in a series that i'll bet most parents had thought --hoped ! -- was a fad that had long since vanished .",
+   "label": 0
+  },
+  {
+   "pool_index": 9572,
+   "split": "validation",
+   "text": "the story is predictable , the jokes are typical sandler fare , and the romance with ryder is puzzling .",
+   "label": 0
+  },
+  {
+   "pool_index": 9590,
+   "split": "validation",
+   "text": "when the precise nature of matthew's predicament finally comes into sharp focus , the revelation fails to justify the build-up .",
+   "label": 0
+  },
+  {
+   "pool_index": 9629,
+   "split": "test",
+   "text": "kinnear . . . gives his best screen performance with an oddly winning portrayal of one of life's ultimate losers .",
+   "label": 1
+  },
+  {
+   "pool_index": 9754,
+   "split": "test",
+   "text": "assayas' ambitious , sometimes beautiful adaptation of jacques chardonne's novel .",
+   "label": 1
+  },
+  {
+   "pool_index": 9939,
+   "split": "test",
+   "text": "steers , in his feature film debut , has created a brilliant motion picture .",
+   "label": 1
+  },
+  {
+   "pool_index": 10269,
+   "split": "test",
+   "text": "my advice is to skip the film and pick up the soundtrack .",
+   "label": 0
+  },
+  {
+   "pool_index": 10341,
+   "split": "test",
+   "text": "behan's memoir is great material for a film -- rowdy , brawny and lyrical in the best irish sense -- but sheridan has settled for a lugubrious romance .",
+   "label": 0
+  },
+  {
+   "pool_index": 10354,
+   "split": "test",
+   "text": "report card : doesn't live up to the exalted tagline - there's definite room for improvement . doesn't deserve a passing grade ( even on a curve ) .",
+   "label": 0
+  },
+  {
+   "pool_index": 10418,
+   "split": "test",
+   "text": "a good-looking but ultimately pointless political thriller with plenty of action and almost no substance .",
+   "label": 0
+  },
+  {
+   "pool_index": 10618,
+   "split": "test",
+   "text": "any film that doesn't even in passing mention political prisoners , poverty and the boat loads of people who try to escape the country is less a documentary and more propaganda by way of a valentine sealed with a kiss .",
+   "label": 0
+  }
+ ]
+}
