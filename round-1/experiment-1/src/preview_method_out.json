@@ -1,0 +1,19 @@
+{
+ "datasets": [
+  {
+   "dataset": "rotten_tomatoes",
+   "examples": [
+    {
+     "input": "the rock is destined to be the 21st century's new \" conan \" and that he's going to make a splash even greater than arnold schwarzenegger , jean-claud van damme or steven segal .",
+     "output": "1",
+     "metadata_fold": 0,
+     "metadata_split": "test",
+     "metadata_n_train": 250,
+     "metadata_seed": 0,
+     "predict_LR_C100": "1",
+     "predict_NB_alpha0.3": "1"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "datasets": [
+  {
+   "dataset": "rotten_tomatoes",
+   "examples": [
+    {
+     "input": "the rock is destined to be the 21st century's new \" conan \" and that he's going to make a splash even greater than arnold schwarzenegger , jean-claud van damme or steven segal .",
+     "output": "1",
+     "metadata_fold": 0,
+     "metadata_split": "test",
+     "metadata_n_train": 250,
+     "metadata_seed": 0,
+     "predict_LR_C100": "1",
+     "predict_NB_alpha0.3": "1"
+    },
+    {
+     "input": "the gorgeously elaborate continuation of \" the lord of the rings \" trilogy is so huge that a column of words cannot adequately describe co-writer/director peter jackson's expanded vision of j . r . r . tolkien's middle-earth .",
+     "output": "1",
+     "metadata_fold": 0,
+     "metadata_split": "test",
+     "metadata_n_train": 250,
+     "metadata_seed": 0,
+     "predict_LR_C100": "1",
+     "predict_NB_alpha0.3": "1"
+    },
+    {
+     "input": "steers turns in a snappy screenplay that curls at the edges ; it's so clever you want to hate it . but he somehow pulls it off .",
+     "output": "1",
+     "metadata_fold": 0,
+     "metadata_split": "test",
+     "metadata_n_train": 250,
+     "metadata_seed": 0,
+     "predict_LR_C100": "1",
+     "predict_NB_alpha0.3": "1"
+    }
+   ]
+  }
+ ]
+}

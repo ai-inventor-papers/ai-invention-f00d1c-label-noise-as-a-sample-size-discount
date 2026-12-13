@@ -1,0 +1,7 @@
+entries:
+  - path: scratch/
+    delete: regenerable
+    source: "uv run method.py --stage data"
+  - path: __pycache__/
+    delete: regenerable
+    source: "uv run method.py --stage data"
