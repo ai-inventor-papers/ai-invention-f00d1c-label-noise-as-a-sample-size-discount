@@ -1,0 +1,5 @@
+# Heavy-path decisions for this workspace.
+entries:
+  - path: .venv/
+    delete: regenerable
+    source: "uv sync"

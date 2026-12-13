@@ -1,0 +1,39 @@
+{
+ "datasets": [
+  {
+   "dataset": "sentence_polarity_cells",
+   "examples": [
+    {
+     "input": "sentence polarity, seed=0, training items n=250, label noise e=0.00",
+     "output": "{\"LR\": 0.579934, \"NB\": 0.583216, \"EM-NB\": 0.583685, \"EM-NB-oracle-e\": 0.583685}",
+     "metadata_fold": 0,
+     "metadata_n": 250,
+     "metadata_e_true": 0.0,
+     "metadata_e_realised": 0.0,
+     "metadata_e_hat_EM_NB": 0.001,
+     "predict_LR": "0.579934",
+     "predict_NB": "0.583216",
+     "predict_EM_NB": "0.583685",
+     "predict_EM_NB_oracle_e": "0.583685"
+    }
+   ]
+  },
+  {
+   "dataset": "sentence_polarity_test_predictions",
+   "examples": [
+    {
+     "input": "the characters are paper thin and the plot is so cliched and contrived that it makes your least favorite james bond movie seem as cleverly plotted as the usual suspects .",
+     "output": "neg",
+     "metadata_fold": 0,
+     "metadata_n": 8529,
+     "metadata_e_true": 0.0,
+     "metadata_e_realised": 0.0,
+     "predict_LR": "neg",
+     "predict_NB": "neg",
+     "predict_EM_NB": "neg",
+     "predict_EM_NB_oracle_e": "neg"
+    }
+   ]
+  }
+ ]
+}

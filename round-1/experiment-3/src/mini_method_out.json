@@ -1,0 +1,89 @@
+{
+ "datasets": [
+  {
+   "dataset": "sentence_polarity_cells",
+   "examples": [
+    {
+     "input": "sentence polarity, seed=0, training items n=250, label noise e=0.00",
+     "output": "{\"LR\": 0.579934, \"NB\": 0.583216, \"EM-NB\": 0.583685, \"EM-NB-oracle-e\": 0.583685}",
+     "metadata_fold": 0,
+     "metadata_n": 250,
+     "metadata_e_true": 0.0,
+     "metadata_e_realised": 0.0,
+     "metadata_e_hat_EM_NB": 0.001,
+     "predict_LR": "0.579934",
+     "predict_NB": "0.583216",
+     "predict_EM_NB": "0.583685",
+     "predict_EM_NB_oracle_e": "0.583685"
+    },
+    {
+     "input": "sentence polarity, seed=0, training items n=250, label noise e=0.05",
+     "output": "{\"LR\": 0.556024, \"NB\": 0.57384, \"EM-NB\": 0.573371, \"EM-NB-oracle-e\": 0.573371}",
+     "metadata_fold": 0,
+     "metadata_n": 250,
+     "metadata_e_true": 0.05,
+     "metadata_e_realised": 0.08,
+     "metadata_e_hat_EM_NB": 0.001,
+     "predict_LR": "0.556024",
+     "predict_NB": "0.573840",
+     "predict_EM_NB": "0.573371",
+     "predict_EM_NB_oracle_e": "0.573371"
+    },
+    {
+     "input": "sentence polarity, seed=0, training items n=250, label noise e=0.10",
+     "output": "{\"LR\": 0.560244, \"NB\": 0.568214, \"EM-NB\": 0.568214, \"EM-NB-oracle-e\": 0.570089}",
+     "metadata_fold": 0,
+     "metadata_n": 250,
+     "metadata_e_true": 0.1,
+     "metadata_e_realised": 0.096,
+     "metadata_e_hat_EM_NB": 0.001,
+     "predict_LR": "0.560244",
+     "predict_NB": "0.568214",
+     "predict_EM_NB": "0.568214",
+     "predict_EM_NB_oracle_e": "0.570089"
+    }
+   ]
+  },
+  {
+   "dataset": "sentence_polarity_test_predictions",
+   "examples": [
+    {
+     "input": "the characters are paper thin and the plot is so cliched and contrived that it makes your least favorite james bond movie seem as cleverly plotted as the usual suspects .",
+     "output": "neg",
+     "metadata_fold": 0,
+     "metadata_n": 8529,
+     "metadata_e_true": 0.0,
+     "metadata_e_realised": 0.0,
+     "predict_LR": "neg",
+     "predict_NB": "neg",
+     "predict_EM_NB": "neg",
+     "predict_EM_NB_oracle_e": "neg"
+    },
+    {
+     "input": "more maudlin than sharp .",
+     "output": "neg",
+     "metadata_fold": 0,
+     "metadata_n": 8529,
+     "metadata_e_true": 0.0,
+     "metadata_e_realised": 0.0,
+     "predict_LR": "neg",
+     "predict_NB": "neg",
+     "predict_EM_NB": "neg",
+     "predict_EM_NB_oracle_e": "neg"
+    },
+    {
+     "input": "stay clear of reminding yourself that it's a \" true story \" and you're likely to have one helluva time at the movies .",
+     "output": "pos",
+     "metadata_fold": 0,
+     "metadata_n": 8529,
+     "metadata_e_true": 0.0,
+     "metadata_e_realised": 0.0,
+     "predict_LR": "neg",
+     "predict_NB": "neg",
+     "predict_EM_NB": "neg",
+     "predict_EM_NB_oracle_e": "neg"
+    }
+   ]
+  }
+ ]
+}
