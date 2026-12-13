@@ -1,0 +1,410 @@
+{
+ "source": "sentence_polarity.csv (Rotten Tomatoes sentence polarity, 10,662 snippets), random stratified 50 pos + 50 neg, seed 0",
+ "datasets": [
+  {
+   "dataset": "sentence_polarity",
+   "examples": [
+    {
+     "input": "amid the cliché and foreshadowing , cage manages a degree of casual realism . . . that is routinely dynamited by blethyn .",
+     "output": "neg"
+    },
+    {
+     "input": "every visual joke is milked , every set-up obvious and lengthy , every punchline predictable . there's no energy .",
+     "output": "neg"
+    },
+    {
+     "input": "a witty , whimsical feature debut .",
+     "output": "pos"
+    },
+    {
+     "input": "it is depressing , ruthlessly pained and depraved , the movie equivalent of staring into an open wound .",
+     "output": "neg"
+    },
+    {
+     "input": "fans of plympton's shorts may marginally enjoy the film , but it is doubtful this listless feature will win him any new viewers .",
+     "output": "neg"
+    },
+    {
+     "input": "occasionally , in the course of reviewing art-house obscurities and slam-bam action flicks , a jaded critic smacks into something truly new .",
+     "output": "pos"
+    },
+    {
+     "input": "the wild thornberrys movie is pleasant enough and the message of our close ties with animals can certainly not be emphasized enough .",
+     "output": "pos"
+    },
+    {
+     "input": "schmaltzy and unfunny , adam sandler's cartoon about hanukkah is numbingly bad , little nicky bad , 10 worst list bad .",
+     "output": "neg"
+    },
+    {
+     "input": "it all drags on so interminably it's like watching a miserable relationship unfold in real time .",
+     "output": "neg"
+    },
+    {
+     "input": "director juan jose campanella could have turned this into an argentine retread of \" iris \" or \" american beauty , \" but instead pulls a little from each film and creates something more beautiful than either of those films .",
+     "output": "pos"
+    },
+    {
+     "input": "an intriguing cinematic omnibus and round-robin that occasionally is more interesting in concept than in execution .",
+     "output": "pos"
+    },
+    {
+     "input": "possibly the most irresponsible picture ever released by a major film studio .",
+     "output": "neg"
+    },
+    {
+     "input": "it would work much better as a one-hour tv documentary .",
+     "output": "neg"
+    },
+    {
+     "input": "less cinematically powerful than quietly and deeply moving , which is powerful in itself .",
+     "output": "pos"
+    },
+    {
+     "input": "bullock's complete lack of focus and ability quickly derails the film",
+     "output": "neg"
+    },
+    {
+     "input": "promises is one film that's truly deserving of its oscar nomination .",
+     "output": "pos"
+    },
+    {
+     "input": "comes off as a long , laborious whine , the bellyaching of a paranoid and unlikable man .",
+     "output": "neg"
+    },
+    {
+     "input": "sparse but oddly compelling .",
+     "output": "pos"
+    },
+    {
+     "input": ". . . a preachy parable stylized with a touch of john woo bullet ballet .",
+     "output": "neg"
+    },
+    {
+     "input": "pleasant but not more than recycled jock piffle .",
+     "output": "neg"
+    },
+    {
+     "input": "by turns touching , raucously amusing , uncomfortable , and , yes , even sexy , never again is a welcome and heartwarming addition to the romantic comedy genre .",
+     "output": "pos"
+    },
+    {
+     "input": "not at all clear what it's trying to say and even if it were  i doubt it would be all that interesting .",
+     "output": "neg"
+    },
+    {
+     "input": "fans of so-bad-they're-good cinema may find some fun in this jumbled mess .",
+     "output": "neg"
+    },
+    {
+     "input": "if mostly martha is mostly unsurprising , it's still a sweet , even delectable diversion .",
+     "output": "pos"
+    },
+    {
+     "input": "scores no points for originality , wit , or intelligence . it's a cookie-cutter movie , a cut-and-paste job .",
+     "output": "neg"
+    },
+    {
+     "input": "the sheer joy and pride they took in their work -- and in each other -- shines through every frame .",
+     "output": "pos"
+    },
+    {
+     "input": "the increasingly diverse french director has created a film that one can honestly describe as looking , sounding and simply feeling like no other film in recent history .",
+     "output": "pos"
+    },
+    {
+     "input": "gambling and throwing a basketball game for money isn't a new plot -- in fact toback himself used it in black and white . but toback's deranged immediacy makes it seem fresh again .",
+     "output": "pos"
+    },
+    {
+     "input": "\" spider-man is better than any summer blockbuster we had to endure last summer , and hopefully , sets the tone for a summer of good stuff . if you're a comic fan , you can't miss it . if you're not , you'll still have a good time . \"",
+     "output": "pos"
+    },
+    {
+     "input": "it's too interested in jerking off in all its byzantine incarnations to bother pleasuring its audience .",
+     "output": "neg"
+    },
+    {
+     "input": "astonishing . . . [frames] profound ethical and philosophical questions in the form of dazzling pop entertainment .",
+     "output": "pos"
+    },
+    {
+     "input": "it's still a comic book , but maguire makes it a comic book with soul .",
+     "output": "pos"
+    },
+    {
+     "input": "the very definition of the 'small' movie , but it is a good stepping stone for director sprecher .",
+     "output": "pos"
+    },
+    {
+     "input": "woody allen has really found his groove these days . the problem is that it is one that allows him to churn out one mediocre movie after another .",
+     "output": "neg"
+    },
+    {
+     "input": "it's quaid who anchors the film with his effortless performance and that trademark grin of his -- so perfect for a ballplayer .",
+     "output": "pos"
+    },
+    {
+     "input": "there's back-stabbing , inter-racial desire and , most importantly , singing and dancing .",
+     "output": "pos"
+    },
+    {
+     "input": "take care of my cat offers a refreshingly different slice of asian cinema .",
+     "output": "pos"
+    },
+    {
+     "input": "delivers the sexy razzle-dazzle that everyone , especially movie musical fans , has been hoping for .",
+     "output": "pos"
+    },
+    {
+     "input": "instead of accurately accounting a terrible true story , the film's more determined to become the next texas chainsaw massacre . but what about the countless other people who'd merely like to watch a solid tale about a universally interesting soul ?",
+     "output": "neg"
+    },
+    {
+     "input": "madonna still can't act a lick .",
+     "output": "neg"
+    },
+    {
+     "input": "the film is all a little lit crit 101 , but it's extremely well played and often very funny .",
+     "output": "pos"
+    },
+    {
+     "input": "it's plotless , shapeless -- and yet , it must be admitted , not entirely humorless . indeed , the more outrageous bits achieve a shock-you-into-laughter intensity of almost dadaist proportions .",
+     "output": "pos"
+    },
+    {
+     "input": "provides the kind of 'laugh therapy' i need from movie comedies -- offbeat humor , amusing characters , and a happy ending . after seeing 'analyze that , ' i feel better already .",
+     "output": "pos"
+    },
+    {
+     "input": "a film of quiet power .",
+     "output": "pos"
+    },
+    {
+     "input": "while the script starts promisingly , it loses steam towards the middle and never really develops beyond attacking obvious target .",
+     "output": "neg"
+    },
+    {
+     "input": "though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining .",
+     "output": "neg"
+    },
+    {
+     "input": "it might be the first sci-fi comedy that could benefit from a three's company-style laugh track .",
+     "output": "neg"
+    },
+    {
+     "input": "90 punitive minutes of eardrum-dicing gunplay , screeching-metal smashups , and flaccid odd-couple sniping .",
+     "output": "neg"
+    },
+    {
+     "input": "it's like a drive-by . you can drive right by it without noticing anything special , save for a few comic turns , intended and otherwise .",
+     "output": "neg"
+    },
+    {
+     "input": "an ambitious movie that , like shiner's organizing of the big fight , pulls off enough of its effects to make up for the ones that don't come off .",
+     "output": "pos"
+    },
+    {
+     "input": "a gem of a movie .",
+     "output": "pos"
+    },
+    {
+     "input": ". . . an inviting piece of film .",
+     "output": "pos"
+    },
+    {
+     "input": "so beautifully acted and directed , it's clear that washington most certainly has a new career ahead of him if he so chooses .",
+     "output": "pos"
+    },
+    {
+     "input": "say this for the soundtrack , it drowns out the lousy dialogue .",
+     "output": "neg"
+    },
+    {
+     "input": "a depressing confirmation of everything those of us who don't object to the description \" unelected \" have suspected all along : george w . bush is an incurious , uncharismatic , overgrown frat boy with a mean streak a mile wide .",
+     "output": "pos"
+    },
+    {
+     "input": "'a fresh-faced , big-hearted and frequently funny thrill ride for the kiddies , with enough eye candy and cheeky wit to keep parents away from the concession stand . '",
+     "output": "pos"
+    },
+    {
+     "input": "it all looks and plays like a $40 million version of a game you're more likely to enjoy on a computer .",
+     "output": "neg"
+    },
+    {
+     "input": "the pretensions -- and disposable story -- sink the movie . and diesel isn't the actor to save it .",
+     "output": "neg"
+    },
+    {
+     "input": "i'm not sure which is worse : the poor acting by the ensemble cast , the flat dialogue by vincent r . nebrida or the gutless direction by laurice guillen .",
+     "output": "neg"
+    },
+    {
+     "input": "\" home movie \" is a sweet treasure and something well worth your time .",
+     "output": "pos"
+    },
+    {
+     "input": "mendes still doesn't quite know how to fill a frame . like the hanks character , he's a slow study : the action is stilted and the tabloid energy embalmed .",
+     "output": "neg"
+    },
+    {
+     "input": "smart , funny and just honest enough to provide the pleasures of a slightly naughty , just-above-average off- broadway play .",
+     "output": "pos"
+    },
+    {
+     "input": "the name says it all . jackass is a vulgar and cheap-looking version of candid camera staged for the marquis de sade set .",
+     "output": "neg"
+    },
+    {
+     "input": "this 90-minute postmodern voyage was more diverting and thought-provoking than i'd expected it to be .",
+     "output": "pos"
+    },
+    {
+     "input": "it's truly awful and heartbreaking subject matter , but one whose lessons are well worth revisiting as many times as possible .",
+     "output": "pos"
+    },
+    {
+     "input": "a culture clash comedy only half as clever as it thinks it is .",
+     "output": "neg"
+    },
+    {
+     "input": "this is a children's film in the truest sense . it's packed with adventure and a worthwhile environmental message , so it's great for the kids . parents , on the other hand , will be ahead of the plot at all times , and there isn't enough clever innuendo to fil",
+     "output": "neg"
+    },
+    {
+     "input": "has a lot of the virtues of eastwood at his best .",
+     "output": "pos"
+    },
+    {
+     "input": "a small gem from belgium .",
+     "output": "pos"
+    },
+    {
+     "input": "occasionally funny , always very colorful and enjoyably overblown in the traditional almodóvar style .",
+     "output": "pos"
+    },
+    {
+     "input": "after a while , hoffman's quirks and mannerisms , particularly his penchant for tearing up on cue -- things that seem so real in small doses -- become annoying and artificial .",
+     "output": "neg"
+    },
+    {
+     "input": "enough may pander to our basest desires for payback , but unlike many revenge fantasies , it ultimately delivers .",
+     "output": "pos"
+    },
+    {
+     "input": "it's amazingly perceptive in its subtle , supportive but unsentimental look at the marks family .",
+     "output": "pos"
+    },
+    {
+     "input": "return to never land is reliable , standard disney animated fare , with enough creative energy and wit to entertain all ages .",
+     "output": "pos"
+    },
+    {
+     "input": "this is as powerful a set of evidence as you'll ever find of why art matters , and how it can resonate far beyond museum walls and through to the most painfully marginal lives .",
+     "output": "pos"
+    },
+    {
+     "input": "in scope , ambition and accomplishment , children of the century . . . takes kurys' career to a whole new level .",
+     "output": "pos"
+    },
+    {
+     "input": "this dreadfully earnest inversion of the concubine love triangle eschews the previous film's historical panorama and roiling pathos for bug-eyed mugging and gay-niche condescension .",
+     "output": "neg"
+    },
+    {
+     "input": "like most sequels , it takes what worked last time , repeats it and adds more characters , more stunts , more stuff in attempt to camouflage its sameness .",
+     "output": "neg"
+    },
+    {
+     "input": "these three films form a remarkably cohesive whole , both visually and thematically , through their consistently sensitive and often exciting treatment of an ignored people .",
+     "output": "pos"
+    },
+    {
+     "input": "wimps out by going for that pg-13 rating , so the more graphic violence is mostly off-screen and the sexuality is muted .",
+     "output": "neg"
+    },
+    {
+     "input": "it certainly won't win any awards in the plot department but it sets out with no pretensions and delivers big time .",
+     "output": "pos"
+    },
+    {
+     "input": "buy popcorn . take nothing seriously and enjoy the ride .",
+     "output": "pos"
+    },
+    {
+     "input": "the first shocking thing about sorority boys is that it's actually watchable . even more baffling is that it's funny .",
+     "output": "pos"
+    },
+    {
+     "input": "never again swings between false sentiment and unfunny madcap comedy and , along the way , expects the audience to invest in the central relationship as some kind of marriage of true minds .",
+     "output": "neg"
+    },
+    {
+     "input": "who needs love like this ?",
+     "output": "neg"
+    },
+    {
+     "input": "if there was any doubt that peter o'fallon didn't have an original bone in his body , a rumor of angels should dispel it .",
+     "output": "neg"
+    },
+    {
+     "input": "traffics in the kind of prechewed racial clichés that have already been through the corporate stand-up-comedy mill .",
+     "output": "neg"
+    },
+    {
+     "input": "a sad and rote exercise in milking a played-out idea -- a straight guy has to dress up in drag -- that shockingly manages to be even worse than its title would imply .",
+     "output": "neg"
+    },
+    {
+     "input": "directed in a flashy , empty sub-music video style by a director so self-possessed he actually adds a period to his first name",
+     "output": "neg"
+    },
+    {
+     "input": "though moonlight mile is replete with acclaimed actors and actresses and tackles a subject that's potentially moving , the movie is too predictable and too self-conscious to reach a level of high drama .",
+     "output": "neg"
+    },
+    {
+     "input": "i'm not sure which will take longer to heal : the welt on johnny knoxville's stomach from a riot-control projectile or my own tortured psyche .",
+     "output": "neg"
+    },
+    {
+     "input": "nicks , seemingly uncertain what's going to make people laugh , runs the gamut from stale parody to raunchy sex gags to formula romantic comedy .",
+     "output": "neg"
+    },
+    {
+     "input": "it's . . . worth the extra effort to see an artist , still committed to growth in his ninth decade , change while remaining true to his principles with a film whose very subject is , quite pointedly , about the peril of such efforts .",
+     "output": "pos"
+    },
+    {
+     "input": "what makes how i killed my father compelling , besides its terrific performances , is fontaine's willingness to wander into the dark areas of parent-child relationships without flinching .",
+     "output": "pos"
+    },
+    {
+     "input": "a turgid little history lesson , humourless and dull .",
+     "output": "neg"
+    },
+    {
+     "input": "a different and emotionally reserved type of survival story -- a film less about refracting all of world war ii through the specific conditions of one man , and more about that man lost in its midst .",
+     "output": "pos"
+    },
+    {
+     "input": "welles groupie/scholar peter bogdanovich took a long time to do it , but he's finally provided his own broadside at publishing giant william randolph hearst .",
+     "output": "neg"
+    },
+    {
+     "input": "festers in just such a dungpile that you'd swear you were watching monkeys flinging their feces at you .",
+     "output": "neg"
+    },
+    {
+     "input": "attempts by this ensemble film to impart a message are so heavy-handed that they instead pummel the audience .",
+     "output": "neg"
+    },
+    {
+     "input": "the film's hackneyed message is not helped by the thin characterizations , nonexistent plot and pretentious visual style .",
+     "output": "neg"
+    }
+   ]
+  }
+ ]
+}
